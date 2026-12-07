@@ -8,7 +8,7 @@ Klasör: `kaynaklar/dshsinav/` (34 dosya, 87 MB). Kısaltmalar: **LV** Leseverst
 | --- | --- | --- |
 | `HV-AUDIO-HV-Wie_wirkt_ein_Laecheln.m4a` | 9 dk | `…HV-AUFGABEN-Wie_wirkt_ein_Laecheln.pdf` |
 | `hv-beispielprüfung_vortrag.mp3` | 12 dk | Büyük ihtimalle `…beispielpr_fung_hv_aufgaben.pdf` (Staub konulu vortrag) |
-| `Ho__rtext__Wirkung_von_Nachrichten_.m4a` | 12 dk | Görev dosyası bulunamadı |
+| `Ho__rtext__Wirkung_von_Nachrichten_.m4a` | 12 dk | Büyük ihtimalle Greifswald Muster-DSH'nin HV bölümü (konu: Nachrichten) |
 | `02_Titelnummer_2.wma` | 16 dk | Bilinmiyor (dosya adı bilgi vermiyor) |
 
 ## Sınav setleri
@@ -37,16 +37,8 @@ Klasör: `kaynaklar/dshsinav/` (34 dosya, 87 MB). Kısaltmalar: **LV** Leseverst
 
 - İki Heidelberg LV dosyası (`…111955…` ve `…112035…`) **birebir aynı**; biri silinebilir.
 - `Untitled` dosyalarının adlarının başında görünmeyen bir karakter var; terminalde açmak zor olabilir. Yeniden adlandırmak iyi olur.
-- Göttingen ve Greifswald tam denemeler için saklanıyor (Gün 26, 29).
+- Deneme setleri: „Die neue Arbeitswelt“ + „Lächeln“ (Gün 12), ESSEN + „Staub“ (Gün 26), Greifswald + „Nachrichten“ (Gün 29). Bunlara önceden bakma.
 
-## Plana yerleştirme önerisi
+## Plana yerleştirme
 
-| Kullanım | Kaynak |
-| --- | --- |
-| Gün 12 (Deneme: Lesen + Hören) | Set „Die neue Arbeitswelt“ LV + „Wie wirkt ein Lächeln“ HV (ses) |
-| Gün 26 (Tam deneme) | Göttingen + `hv-beispielprüfung_vortrag.mp3` seti |
-| Gün 29 (Tam deneme) | Greifswald (çözümlü) |
-| WiStr pratiği (Gün 14–25) | TU Braunschweig derlemesi (çözümlü), HKA, Halle WSS |
-| Lesen pratiği (2.–4. hafta) | FH Aachen 4 ve 10, Kaiserslautern, Mainz, LMU |
-| Hören pratiği | `Wirkung von Nachrichten` (ses), Heidelberg/HTW/HKA transkriptleri (sesli okunarak) |
-| Schreiben konuları | Benotung von Lehrern, Bargeld abschaffen?, Drogenkonsum |
+Gün gün dağılım `plan/plan.md` içindeki tabloda.
