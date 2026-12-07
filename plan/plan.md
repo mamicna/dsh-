@@ -26,7 +26,7 @@
 ## Plan (elimizdeki kaynaklarla, 7.12.2026 güncellemesi)
 
 Dosyalar `kaynaklar/dshsinav/` içinde; ayrıntılı liste `kaynaklar/README.md`'de.
-Kısaltmalar: **BS** TU Braunschweig derlemesi (`‎Untitled 6…pdf`, çözümlü), **(T)** ses yok, transkript var → tablette sesli okut (aşağıya bak), **(S)** gerçek ses dosyası, **🔜** yeni Hören kaynağı gelecek.
+Kısaltmalar: **BS** TU Braunschweig (`TU-Braunschweig_…` dosyaları; derleme çözümlü), **(T)** ses yok, transkript var → tablette sesli okut (aşağıya bak), **(S)** gerçek ses dosyası, **🔜** yeni Hören kaynağı gelecek.
 
 | Gün | Tarih | Grammatik | Lesen | Hören | Schreiben |
 | --- | --- | --- | --- | --- | --- |

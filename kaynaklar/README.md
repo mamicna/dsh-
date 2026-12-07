@@ -28,15 +28,15 @@ Klasör: `kaynaklar/dshsinav/` (34 dosya, 87 MB). Kısaltmalar: **LV** Leseverst
 | FH Aachen (taranmış) | `aachen dsh 5.pdf` (92 s.) | ? | ? | Taranmış resim, metin okunamıyor |
 | HKA Karlsruhe | `…Modellpruefungssatz_DSH_HKA.pdf` (35 s.) | HV (metin yazılı), LV, WiStr, TP | Flug ins All | **Evet** (Lösungsschlüssel) |
 | TU Kaiserslautern | `…TU_Kaiserslautern_Pr_fungsbeispiel_LV.pdf`, `…_TP.pdf` | LV, TP | Drohnen in der Energiebranche | Kontrol edilecek |
-| TU Braunschweig 2005–2008 | `‎Untitled 6_….pdf` (89 s.) | ~12 sınavın LV + WiStr'i | çeşitli | **Evet** (Korrekturbögen) |
-| TU Braunschweig 07-2006 | `‎Untitled 2_….pdf` (LV), `‎Untitled 4_….pdf` (WiStr) | LV, WiStr | Sicherheit bei Zügen | Hayır |
-| TU Braunschweig 01-2008 | `‎Untitled_….pdf` (LV), `‎Untitled 3_….pdf` (WiStr) | LV, WiStr | Produktivität bei VW | Hayır |
-| TU Braunschweig HV | `‎Untitled 5_….pdf` | HV soruları | — | Hayır, ses yok |
+| TU Braunschweig 2005–2008 | `TU-Braunschweig_2005-2008_Derleme_LV-WiStr_cozumlu.pdf` (89 s.) | ~12 sınavın LV + WiStr'i | çeşitli | **Evet** (Korrekturbögen) |
+| TU Braunschweig 07-2006 | `TU-Braunschweig_2006-07_LV_Sicherheit-bei-Zuegen.pdf`, `TU-Braunschweig_2006-07_WiStr.pdf` | LV, WiStr | Sicherheit bei Zügen | Hayır (LV'nin çözümü derlemede olabilir) |
+| TU Braunschweig 01-2008 | `TU-Braunschweig_2008-01_LV_Produktivitaet-bei-VW.pdf`, `TU-Braunschweig_2008-01_WiStr.pdf` | LV, WiStr | Produktivität bei VW | Hayır |
+| TU Braunschweig HV | `TU-Braunschweig_HV_Aufgaben.pdf` | HV soruları | — | Hayır, ses yok |
 
 ## Notlar
 
-- İki Heidelberg LV dosyası (`…111955…` ve `…112035…`) **birebir aynı**; biri silinebilir.
-- `Untitled` dosyalarının adlarının başında görünmeyen bir karakter var; terminalde açmak zor olabilir. Yeniden adlandırmak iyi olur.
+- Heidelberg LV dosyasının kopyası silindi (7.12.2026).
+- `Untitled` dosyaları `TU-Braunschweig_…` adlarıyla yeniden adlandırıldı.
 - Deneme setleri: „Die neue Arbeitswelt“ + „Lächeln“ (Gün 12), ESSEN + „Staub“ (Gün 26), Greifswald + „Nachrichten“ (Gün 29). Bunlara önceden bakma.
 
 ## Plana yerleştirme
