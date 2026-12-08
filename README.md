@@ -10,6 +10,8 @@
 | `materyaller/gun-XX/` | O günün görevleri (`gorevler.md`) ve çözümler (`cozumler.md`, görevi bitirmeden açma) |
 | `cevaplar/gun-XX/` | Senin cevapların ve yazın (kontrol için) |
 | `hata-defteri.md` | Tüm hataların tek yerde; Cumartesi son saat ve Gün 27/30'da tekrar |
+| `kelimeler.md` | Bütün günlerin kelimeleri |
+| `redemittel.md` | Schreiben kalıpları |
 
 ## Günlük akış
 
