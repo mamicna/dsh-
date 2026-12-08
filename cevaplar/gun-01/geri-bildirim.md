@@ -142,14 +142,12 @@ Kendi mantığınla „muhtemelen yanlış“ dediğin cümleler genelde **?**'d
 
 **5. Fiil + edat kalıpları (sabit ifadeler)**
 - ~~ein neues Hochschulesystem gewöhnen~~ → **mich an** ein neues Hochschulsystem gewöhnen (*sich gewöhnen an* + A)
-- ~~Ich werde eher[?] Fremdsprache studieren~~ → Ich werde **in einer** Fremdsprache studieren
 - ~~ein besser Leben zu bauen~~ → **sich** ein **besseres** Leben **aufzubauen**
 
 ### Diğer hatalar
 
 | Senin | Doğrusu | Kural |
 | --- | --- | --- |
-| Meine[?] Ziel | **Mein** Ziel | *das Ziel* nötr → *mein* |
 | Ingenieur werden weil … | Ingenieur werden**,** weil … | Nebensatz'tan önce virgül |
 | an Dortmund Hochschule | an **der** TU / Fachhochschule **in** Dortmund | Şehir adı + kurum: *an der Hochschule in …* |
 | als mein zweite Option | Meine zweite Option ist Bremen. | *die Option* → *meine*; ayrıca cümleyi böl |
