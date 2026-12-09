@@ -15,7 +15,10 @@ Cevaplarını fotoğrafla gönder; ben metne çevirip `cevaplar/gun-02/` içine 
 
 ## 1. Grammatik (60 dk): weil, obwohl, deshalb, trotzdem
 
-**Çalışma kaynağı:** deutsch.lingolia.com → Grammatik → *Konjunktionen* (kausal ve konzessiv bölümleri).
+**Çalışma kaynağı (Lingolia):**
+- Konu: https://deutsch.lingolia.com/de/grammatik/satzbau/nebensaetze/konjunktionalsaetze
+- Kausal / konzessiv yan cümleler: https://deutsch.lingolia.com/de/grammatik/satzbau/nebensaetze/adverbialsaetze
+- Alıştırmalar: https://deutsch.lingolia.com/de/grammatik/satzbau/nebensaetze/konjunktionalsaetze/uebungen ve https://deutsch.lingolia.com/de/grammatik/satzbau/nebensaetze/adverbialsaetze/uebungen
 
 **Zaman:** 25 dk konu, 30 dk alıştırma, 5 dk yanlışları not etme.
 
