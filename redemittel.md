@@ -69,3 +69,65 @@ Sütun „Satzbau“: kalıptan sonra fiilin nereye gittiği. **V2** = fiil heme
 | Trotzdem lohnt es sich, … zu … | zu + Inf. | Trotzdem lohnt es sich, im Ausland zu studieren. |
 | …, um … zu … (amaç) | zu + Inf. | Man muss es tun, um eine bessere Zukunft zu haben. |
 | Ohne … ist es kaum möglich, … zu … | zu + Inf. | Ohne Fleiß ist es kaum möglich, sein Ziel zu erreichen. |
+
+## Gün 2 — Vor- und Nachteile abwägen
+
+### Konuya giriş
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Immer mehr junge Menschen … | V2 | Immer mehr junge Menschen ziehen für das Studium von zu Hause aus. |
+| Die Frage, ob …, wird oft diskutiert. | V-Ende | Die Frage, ob man allein wohnen sollte, wird oft diskutiert. |
+| Im Folgenden möchte ich die Vor- und Nachteile von … darstellen. | | Im Folgenden möchte ich die Vor- und Nachteile des Alleinwohnens darstellen. |
+
+### Avantajlar
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Für … spricht, dass … | V-Ende | Für das Alleinwohnen spricht, dass man mehr Ruhe hat. |
+| Ein großer Vorteil ist, dass … | V-Ende | Ein großer Vorteil ist, dass man unabhängig ist. |
+| Ein weiterer Vorteil besteht darin, dass … | V-Ende | Ein weiterer Vorteil besteht darin, dass man selbstständiger wird. |
+| Positiv ist auch, dass … | V-Ende | Positiv ist auch, dass niemand stört. |
+
+### Dezavantajlar
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Gegen … spricht, dass … | V-Ende | Gegen das Alleinwohnen spricht, dass es teuer ist. |
+| Ein Nachteil ist, dass … | V-Ende | Ein Nachteil ist, dass man sich einsam fühlen kann. |
+| Problematisch ist (allerdings), dass … | V-Ende | Problematisch ist allerdings, dass die Mieten steigen. |
+| Man darf nicht vergessen, dass … | V-Ende | Man darf nicht vergessen, dass man alles allein erledigen muss. |
+
+### İki tarafı karşılaştırmak
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Einerseits …, andererseits … | V2, V2 | Einerseits **ist** man frei, andererseits **trägt** man alle Kosten allein. |
+| Zwar …, aber … | V2, V2 | Zwar **ist** eine eigene Wohnung teuer, aber man **hat** seine Ruhe. |
+| Im Gegensatz zu … (+ D) | | Im Gegensatz zu einer WG ist eine eigene Wohnung ruhiger. |
+| …, während … | V-Ende | In einer WG hat man Gesellschaft, während man allein oft einsam ist. |
+| Obwohl …, … / …, trotzdem … | V-Ende / V2 | Obwohl es teurer ist, wohne ich lieber allein. |
+
+### Kendi ülken
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| In meinem Heimatland ist es üblich, dass … | V-Ende | In meinem Heimatland ist es üblich, dass Studierende bei den Eltern wohnen. |
+| Bei uns … die meisten Studierenden … | V2 | Bei uns wohnen die meisten Studierenden im Wohnheim. |
+| Im Vergleich zu Deutschland … | V2 | Im Vergleich zu Deutschland ziehen junge Leute bei uns später aus. |
+
+### Görüş bildirmek
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Meiner Meinung nach … | **V2** | Meiner Meinung nach **ist** eine WG die beste Lösung. |
+| Ich bin der Ansicht / Meinung, dass … | V-Ende | Ich bin der Ansicht, dass man zuerst in einer WG wohnen sollte. |
+| Für mich persönlich kommt … (nicht) in Frage, weil … | V-Ende | Für mich kommt eine eigene Wohnung nicht in Frage, weil sie zu teuer ist. |
+| Wenn ich mich entscheiden müsste, würde ich … | V-Ende, V2 | Wenn ich mich entscheiden müsste, würde ich in eine WG ziehen. |
+
+### Sonuç
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Abschließend lässt sich sagen, dass … | V-Ende | Abschließend lässt sich sagen, dass jede Wohnform Vor- und Nachteile hat. |
+| Letztlich hängt es von … ab, ob … | V-Ende | Letztlich hängt es von der Persönlichkeit ab, ob man gern allein wohnt. |
