@@ -131,3 +131,47 @@ Sütun „Satzbau“: kalıptan sonra fiilin nereye gittiği. **V2** = fiil heme
 | --- | --- | --- |
 | Abschließend lässt sich sagen, dass … | V-Ende | Abschließend lässt sich sagen, dass jede Wohnform Vor- und Nachteile hat. |
 | Letztlich hängt es von … ab, ob … | V-Ende | Letztlich hängt es von der Persönlichkeit ab, ob man gern allein wohnt. |
+
+## Gün 3 — İki seçeneği karşılaştırmak
+
+### Karşılaştırma
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Im Vergleich zu … (+ D) | V2 | Im Vergleich zu einer WG **ist** ein Wohnheimzimmer oft günstiger. |
+| Verglichen mit … (+ D) | V2 | Verglichen mit dem Wohnheim **hat** man in einer WG mehr Kontakt. |
+| Im Gegensatz zu … (+ D) | V2 | Im Gegensatz zum Wohnheim **teilt** man sich in einer WG die Küche mit wenigen Leuten. |
+| …, während … | V-Ende | Im Wohnheim ist es oft laut, während es in einer kleinen WG ruhiger ist. |
+| … ist günstiger / ruhiger / zentraler als … | | Ein Wohnheimzimmer ist meistens günstiger als ein WG-Zimmer. |
+| Sowohl … als auch … | | Sowohl das Wohnheim als auch die WG haben Vorteile. |
+| Was … betrifft, … | V2 | Was die Kosten betrifft, **ist** das Wohnheim die bessere Wahl. |
+| Hinsichtlich … (+ G) | V2 | Hinsichtlich der Kosten **gibt** es große Unterschiede. |
+
+### Ölçütleri sıralamak
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Das wichtigste Kriterium ist für mich … | | Das wichtigste Kriterium ist für mich die Ruhe. |
+| Ein weiterer wichtiger Punkt ist … | | Ein weiterer wichtiger Punkt ist die Lage. |
+| Zunächst … / Danach … / Schließlich … | V2 | Zunächst **möchte** ich auf die Kosten eingehen. |
+
+### Konut sözcükleri ve edatları (Kasus!)
+
+| İfade | Kasus | Örnek |
+| --- | --- | --- |
+| wohnen **in** + D | Wo? | Ich wohne **in einem** Wohnheim / **in einer** WG. |
+| ziehen **in** + A | Wohin? | Ich ziehe **in eine** WG. |
+| ausziehen **aus** + D | | Ich ziehe **aus dem** Wohnheim aus. |
+| sich (D) etwas teilen **mit** + D | | Ich teile mir die Küche **mit drei** Mitbewohner**n**. |
+| sich kümmern **um** + A | | In einer WG muss man sich **um den** Haushalt kümmern. |
+| sich verstehen **mit** + D | | Ich verstehe mich gut **mit meinen** Mitbewohner**n**. |
+| die Miete **für** + A | | Die Miete **für ein** WG-Zimmer ist hoch. |
+| **in der Nähe** + G / **von** + D | | Das Wohnheim liegt **in der Nähe der** Uni. |
+
+### Karar vermek
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Ich würde mich für … (+ A) entscheiden, weil … | V-Ende | Ich würde mich für eine WG entscheiden, weil ich gern mit anderen zusammenlebe. |
+| Für mich ist … die bessere Wahl, denn … | V2 | Für mich ist das Wohnheim die bessere Wahl, denn es ist günstiger. |
+| Alles in allem … | V2 | Alles in allem **passt** eine WG besser zu mir. |
