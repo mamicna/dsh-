@@ -1,4 +1,6 @@
-# Gün 3 — Perşembe, 10 Aralık 2026 (15:00–19:00)
+# Gün 3 — Cuma, 11 Aralık 2026 (15:00–19:00)
+
+> 10.12'de çalışılamadığı için bu gün bir gün kaydırıldı.
 
 | Saat | Beceri | Konu |
 | --- | --- | --- |

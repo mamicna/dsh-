@@ -1,4 +1,4 @@
-# DSH Hazırlık (8 Aralık 2026 – 6 Ocak 2027)
+# DSH Hazırlık (8 Aralık 2026 – 7 Ocak 2027)
 
 30 günlük DSH Almanca sınavı hazırlığı. Günde 4 saat: Grammatik, Lesen, Hören, Schreiben (1'er saat).
 
