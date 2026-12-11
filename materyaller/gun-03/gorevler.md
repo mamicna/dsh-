@@ -1,13 +1,14 @@
-# Gün 3 — Cuma, 11 Aralık 2026 (15:00–19:00)
+# Gün 3 — Cumartesi, 12 Aralık 2026 (8:00–13:00)
 
-> 10.12'de çalışılamadığı için bu gün bir gün kaydırıldı.
+> 10.12 ve 11.12'de çalışılamadığı için bu gün iki gün kaydırıldı.
 
 | Saat | Beceri | Konu |
 | --- | --- | --- |
-| 15:00–16:00 | Grammatik | Kasus ve Präpositionen |
-| 16:00–17:00 | Lesen | TU Braunschweig DSH 7-2005: „Telefonieren übers Internet“ |
-| 17:00–18:00 | Hören | DW Top-Thema: sayılar ve rakamlar |
-| 18:00–19:00 | Schreiben | Wohnheim oder WG? |
+| 8:00–9:00 | Grammatik | Kasus ve Präpositionen |
+| 9:00–10:00 | Lesen | TU Braunschweig DSH 7-2005: „Telefonieren übers Internet“ |
+| 10:00–11:00 | Hören | DW Top-Thema: sayılar ve rakamlar |
+| 11:00–12:00 | Schreiben | Wohnheim oder WG? |
+| 12:00–13:00 | Tekrar (Cumartesi) | Hata defteri + kelime listesi (aşağıda, bölüm 5) |
 
 Cevaplarını fotoğrafla gönder; ben metne çevirip `cevaplar/gun-03/` içine kaydederim. Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
 
@@ -309,3 +310,20 @@ Schreiben Sie einen Text (ca. 250 Wörter) zum Thema **„Wohnheim oder WG?“**
 - [ ] *deshalb / trotzdem* + fiil hemen arkada mı?
 - [ ] Nebensatz'ta fiil sonda mı, virgül var mı?
 - [ ] 5 paragraf, ~250 kelime (sayfanın altına yaz)
+
+---
+
+## 5. Cumartesi tekrarı (60 dk): Hata defteri + kelimeler
+
+**1. Hata defteri (30 dk):** `hata-defteri.md` dosyasını aç.
+- Her satırda sadece **„Yanlış“** sütununa bak, doğrusunu kâğıda kendin yaz; sonra „Doğru“ sütunuyla karşılaştır.
+- Hâlâ yanlış yaptıklarını işaretle; bunlar haftaya tekrar sorulacak.
+- En sık tekrar eden 3 kuralı (örneğin *deshalb + V2*, *Nebensatz → fiil sonda*, *virgül*) bir kâğıda büyük harflerle yaz ve masana as.
+
+**2. Kelimeler (30 dk):** `kelimeler.md` dosyasını aç.
+- Türkçe sütununu kapat; Almanca kelimeden anlamı söyle.
+- Sonra tersi: Türkçeden Almancaya, **artikeli ve çoğuluyla** birlikte.
+- Bilemediklerini işaretle; her biriyle kendi cümleni kur (en az 5 cümle).
+- Bugünkü Lesen'den gelen yeni kelimeleri de ekle.
+
+**Gönder:** Hâlâ yanlış yaptığın hata defteri satırları ve kurduğun 5 cümle.
