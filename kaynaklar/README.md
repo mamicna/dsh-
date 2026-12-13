@@ -23,7 +23,7 @@ Klasör: `kaynaklar/dshsinav/` (34 dosya, 87 MB). Kısaltmalar: **LV** Leseverst
 | LMU München | `…LMU_M_nchen_DSH_Beispiel.pdf` (26 s.) | Tam set + bilgi | Stauforschung | Kontrol edilecek |
 | HTW Berlin | `…HTW_Berlin_Beispiel-DSH_schriftlicher_Teil.pdf` | HV (transkript dahil), LV, WiStr | — | Kontrol edilecek |
 | Halle (Studienkolleg) | `…Pr_fungsteil_Leseverstehen.pdf`, `…Pr_fungsteil_WSS.pdf` | LV, WSS | Abholzung / Palmöl | Kısmen (WSS) |
-| FH Aachen Modelltest 10 | `…FH-Aachen_DSH-Modelltest_10_2022.pdf` | LV, WiStr | Marathonlauf | Kontrol edilecek |
+| FH Aachen Modelltest 10 | `…FH-Aachen_DSH-Modelltest_10_2022.pdf` (13 s.) | LV (s. 1–5), WiStr (s. 6–7), HV-Aufgaben (s. 8–11, ses yok), TP (s. 12), sözlü (s. 13) | Marathonlauf; HV: Geothermie; TP: Studienplätze für ausländische Bewerber; sözlü: Mehrgenerationenwohnen | Hayır |
 | FH Aachen Modelltest 4 | `aachen modaltest 4.pdf` | LV, WiStr | Terra Preta | Kontrol edilecek |
 | FH Aachen (taranmış) | `aachen dsh 5.pdf` (92 s.) | ? | ? | Taranmış resim, metin okunamıyor |
 | HKA Karlsruhe | `…Modellpruefungssatz_DSH_HKA.pdf` (35 s.) | HV (metin yazılı), LV, WiStr, TP | Flug ins All | **Evet** (Lösungsschlüssel) |

@@ -48,7 +48,7 @@ Kısaltmalar: **BS** TU Braunschweig (`TU-Braunschweig_…` dosyaları; derleme 
 | 16 | Cu 25.12 | Nominal ↔ verbal: kausal, konzessiv | Kaiserslautern: Drohnen in der Energiebranche | 🔜 | Erneuerbare Energien |
 | 17 | Ct 26.12 | Nominal ↔ verbal: temporal, modal, final | BS 9-2006: Autotransportschiff / Ballastwasser | 🔜 | Vegetarische Mensa |
 | 18 | Pz 27.12 | Partizip I ve II als Adjektiv | HKA: Dunkle Infrastruktur | 🔜 | Ehrenamt |
-| 19 | Pt 28.12 | Erweiterte Partizipialattribute | BS 9-2007: Der achte Ozean | 🔜 | **FH Aachen MT 10 TP:** Mehrgenerationenwohnen |
+| 19 | Pt 28.12 | Erweiterte Partizipialattribute | BS 9-2007: Der achte Ozean | 🔜 | **FH Aachen MT 10, s. 13:** Mehrgenerationenwohnen |
 | 20 | Sa 29.12 | Partizipialattribut ↔ Relativsatz | BS 07-2006 WiStr + BS derlemesinden kalan bir sınav | 🔜 | Fachkräftemangel |
 | 21 | Ça 30.12 | Konjunktiv I, indirekte Rede | BS derlemesinden kalan bir sınav | 🔜 | Fake News |
 | 22 | Pe 31.12 | Subjektive Modalverben | FH Aachen DSH 5 (taranmış) | 🔜 | Stress im Studium |

@@ -175,3 +175,51 @@ Sütun „Satzbau“: kalıptan sonra fiilin nereye gittiği. **V2** = fiil heme
 | Ich würde mich für … (+ A) entscheiden, weil … | V-Ende | Ich würde mich für eine WG entscheiden, weil ich gern mit anderen zusammenlebe. |
 | Für mich ist … die bessere Wahl, denn … | V2 | Für mich ist das Wohnheim die bessere Wahl, denn es ist günstiger. |
 | Alles in allem … | V2 | Alles in allem **passt** eine WG besser zu mir. |
+
+## Gün 4 — Önem vurgulamak ve öneri yapmak
+
+### Önem vurgulamak
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| … spielt eine wichtige Rolle für … (+ A) | | Bewegung spielt eine wichtige Rolle für die Gesundheit. |
+| Es ist unbestritten, dass … | V-Ende | Es ist unbestritten, dass Sport gesund ist. |
+| Studien zeigen, dass … | V-Ende | Studien zeigen, dass regelmäßige Bewegung Stress reduziert. |
+| … trägt dazu bei, dass … / … zu … (+ D) beitragen | V-Ende | Sport trägt dazu bei, dass man besser schläft. |
+| Nicht zu unterschätzen ist … | V2 | Nicht zu unterschätzen ist der soziale Aspekt. |
+
+### Bir sorunun nedenleri
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Ein häufiger Grund dafür ist, dass … | V-Ende | Ein häufiger Grund dafür ist, dass viele Menschen wenig Zeit haben. |
+| Das hängt (auch) damit zusammen, dass … | V-Ende | Das hängt damit zusammen, dass viele Berufe im Sitzen ausgeübt werden. |
+| Viele Menschen klagen über … (+ A) | | Viele Menschen klagen über Zeitmangel. |
+| Hinzu kommt … (+ Nom.) | V2 | Hinzu kommt die fehlende Motivation. |
+
+### Öneri yapmak
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Man sollte … | V2 | Man sollte öfter die Treppe statt des Aufzugs nehmen. |
+| Es empfiehlt sich, … zu … | zu + Inf. | Es empfiehlt sich, mit dem Fahrrad zur Uni zu fahren. |
+| Eine Möglichkeit wäre, … zu … | zu + Inf. | Eine Möglichkeit wäre, in der Mittagspause spazieren zu gehen. |
+| Sinnvoll wäre es auch, … zu … | zu + Inf. | Sinnvoll wäre es auch, feste Trainingszeiten einzuplanen. |
+| Wer …, sollte … | V-Ende, V2 | Wer wenig Zeit hat, sollte kurze Trainingseinheiten machen. |
+| Statt … (+ G) … | | Statt des Autos kann man das Fahrrad nehmen. |
+
+### Sporla ilgili sıfat + isim (sıfat çekimi!)
+
+| Tip | Örnek |
+| --- | --- |
+| 1 (der/die/das) | die regelmäßig**e** Bewegung, mit dem tägliche**n** Training, die körperlich**e** Gesundheit |
+| 2 (ein/kein/mein) | ein gesund**es** Leben, ein kurz**er** Spaziergang, mein**e** täglich**e** Routine |
+| 3 (artikelsiz) | bei schlecht**em** Wetter, mit wenig frei**er** Zeit, regelmäßig**e** Pausen |
+
+### Kişisel deneyim ve sonuç
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Was mich betrifft, … | V2 | Was mich betrifft, **gehe** ich dreimal pro Woche joggen. |
+| In meinem Heimatland ist … sehr beliebt. | | In meinem Heimatland ist Fußball sehr beliebt. |
+| Zusammenfassend kann man sagen, dass … | V-Ende | Zusammenfassend kann man sagen, dass schon kleine Veränderungen viel bewirken. |
