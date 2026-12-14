@@ -223,3 +223,43 @@ Sütun „Satzbau“: kalıptan sonra fiilin nereye gittiği. **V2** = fiil heme
 | Was mich betrifft, … | V2 | Was mich betrifft, **gehe** ich dreimal pro Woche joggen. |
 | In meinem Heimatland ist … sehr beliebt. | | In meinem Heimatland ist Fußball sehr beliebt. |
 | Zusammenfassend kann man sagen, dass … | V-Ende | Zusammenfassend kann man sagen, dass schon kleine Veränderungen viel bewirken. |
+
+## Gün 5 — Chancen und Risiken darstellen, Entwicklungen beschreiben
+
+### Avantajlar / fırsatlar
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| … bietet viele Chancen für … (+ A) | | Der Tourismus bietet viele Chancen für strukturschwache Regionen. |
+| Ein großer Vorteil besteht darin, dass … | V-Ende | Ein großer Vorteil besteht darin, dass neue Arbeitsplätze entstehen. |
+| … profitiert von … (+ D) | | Die lokale Wirtschaft profitiert von den Einnahmen. |
+| … sorgt für … (+ A) | | Der Tourismus sorgt für kulturellen Austausch. |
+
+### Riskler / sorunlar
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Auf der anderen Seite birgt … auch Risiken. | | Auf der anderen Seite birgt der Massentourismus auch Risiken. |
+| … führt (oft) zu … (+ D) | | Der Tourismus führt oft zu steigenden Mieten. |
+| Ein ernstes Problem ist, dass … | V-Ende | Ein ernstes Problem ist, dass die Umwelt belastet wird. |
+| … leidet unter … (+ D) | | Die einheimische Bevölkerung leidet unter Lärm und Verkehr. |
+| Während …, … | V-Ende, V1 | Während Hotels profitieren, leiden die Einwohner unter hohen Preisen. |
+
+### Gelişmeyi anlatmak (geçmiş zaman!)
+
+| Kalıp | Zaman | Örnek |
+| --- | --- | --- |
+| Die Zahl der … ist (stark) gestiegen / gesunken. | Perfekt (sein!) | Die Zahl der Touristen ist in den letzten Jahren stark gestiegen. |
+| Im Jahr … kamen rund … Touristen nach … | Präteritum | Im Jahr 2019 kamen rund 50 Millionen Touristen in die Türkei. |
+| In den letzten zehn Jahren hat sich … stark verändert. | Perfekt | In den letzten zehn Jahren hat sich der Tourismus stark verändert. |
+| Nachdem …, … | Plusquamperfekt + Präteritum | Nachdem man neue Flughäfen gebaut hatte, kamen mehr Besucher. |
+| Früher …, heute … | Präteritum ↔ Präsens | Früher war die Küste ruhig, heute ist sie überfüllt. |
+
+### Kendi görüşünü bildirmek ve öneri
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Meiner Ansicht nach überwiegen … | V2 | Meiner Ansicht nach überwiegen die Vorteile, wenn … |
+| Entscheidend ist, dass … | V-Ende | Entscheidend ist, dass der Tourismus nachhaltig gestaltet wird. |
+| Man könnte zum Beispiel … | V2 | Man könnte zum Beispiel die Zahl der Kreuzfahrtschiffe begrenzen. |
+| Zusammenfassend lässt sich sagen, dass … | V-Ende | Zusammenfassend lässt sich sagen, dass Tourismus Chance und Problem zugleich ist. |
