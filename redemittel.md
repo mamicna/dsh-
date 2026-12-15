@@ -263,3 +263,41 @@ Sütun „Satzbau“: kalıptan sonra fiilin nereye gittiği. **V2** = fiil heme
 | Entscheidend ist, dass … | V-Ende | Entscheidend ist, dass der Tourismus nachhaltig gestaltet wird. |
 | Man könnte zum Beispiel … | V2 | Man könnte zum Beispiel die Zahl der Kreuzfahrtschiffe begrenzen. |
 | Zusammenfassend lässt sich sagen, dass … | V-Ende | Zusammenfassend lässt sich sagen, dass Tourismus Chance und Problem zugleich ist. |
+
+## Gün 6 — Bir olguyu değerlendirmek: Chancen und Gefahren
+
+### Giriş: bir olguyu tanıtmak
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| … gehören heute zum Alltag vieler Menschen. | | Soziale Medien gehören heute zum Alltag vieler Menschen. |
+| Kaum ein anderes Thema wird so kontrovers diskutiert wie … | | Kaum ein anderes Thema wird so kontrovers diskutiert wie die Nutzung sozialer Medien. |
+| Es stellt sich die Frage, ob … | V-Ende | Es stellt sich die Frage, ob soziale Medien mehr schaden als nützen. |
+
+### Faydalar (Relativsatz ile!)
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| … ermöglichen es, … zu … | zu + Inf. | Soziale Medien ermöglichen es, mit Freunden in Kontakt zu bleiben, die weit weg wohnen. |
+| Ein weiterer Vorteil ist, dass … | V-Ende | Ein weiterer Vorteil ist, dass man schnell an Informationen kommt. |
+| … bieten eine Plattform, auf der … | V-Ende | Sie bieten eine Plattform, auf der man Ideen austauschen kann. |
+| Besonders für …, die …, sind … nützlich. | V-Ende | Besonders für Studierende, die im Ausland leben, sind sie nützlich. |
+
+### Tehlikeler / dezavantajlar
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Allerdings dürfen die Gefahren nicht unterschätzt werden. | | |
+| … birgt die Gefahr, dass … | V-Ende | Die ständige Nutzung birgt die Gefahr, dass man süchtig wird. |
+| Hinzu kommt, dass … | V-Ende | Hinzu kommt, dass sich Falschmeldungen schnell verbreiten. |
+| Viele Nutzer, denen …, … | Relativsatz (Dat.) | Viele Nutzer, denen der Datenschutz egal ist, geben private Informationen preis. |
+| … kann dazu führen, dass … | V-Ende | Der ständige Vergleich mit anderen kann dazu führen, dass man unzufrieden wird. |
+
+### Görüş ve sonuç
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Alles, was …, … | was + V-Ende | Alles, was man online stellt, bleibt im Netz. |
+| Es kommt darauf an, wie … | V-Ende | Es kommt darauf an, wie man soziale Medien nutzt. |
+| Meines Erachtens sollte man … | V2 | Meines Erachtens sollte man die Bildschirmzeit bewusst begrenzen. |
+| Abschließend lässt sich festhalten, dass … | V-Ende | Abschließend lässt sich festhalten, dass soziale Medien weder nur Fluch noch nur Segen sind. |
