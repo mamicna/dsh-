@@ -301,3 +301,40 @@ Sütun „Satzbau“: kalıptan sonra fiilin nereye gittiği. **V2** = fiil heme
 | Es kommt darauf an, wie … | V-Ende | Es kommt darauf an, wie man soziale Medien nutzt. |
 | Meines Erachtens sollte man … | V2 | Meines Erachtens sollte man die Bildschirmzeit bewusst begrenzen. |
 | Abschließend lässt sich festhalten, dass … | V-Ende | Abschließend lässt sich festhalten, dass soziale Medien weder nur Fluch noch nur Segen sind. |
+
+## Gün 7 — Bir sorunu anlatmak ve önlem önermek (Passiv ile)
+
+### Sorunu tanıtmak
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Jährlich werden … produziert / weggeworfen. | Passiv | Jährlich werden weltweit über 400 Millionen Tonnen Plastik produziert. |
+| … stellt ein ernstes Problem dar. | | Plastikmüll stellt ein ernstes Problem für die Umwelt dar. |
+| Es ist bekannt / belegt, dass … | Zustandspassiv + V-Ende | Es ist wissenschaftlich belegt, dass Mikroplastik in Lebensmitteln vorkommt. |
+
+### Sonuçlar
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| … wird durch … gefährdet / belastet. | Passiv + durch | Das Leben im Meer wird durch Plastikmüll gefährdet. |
+| Die Folgen sind verheerend: … | | Die Folgen sind verheerend: Tiere verwechseln Plastik mit Nahrung. |
+| … gelangt über … in … | | Mikroplastik gelangt über die Nahrungskette in den menschlichen Körper. |
+
+### Önlemler (Passiv + Modalverb)
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Es müssen dringend Maßnahmen ergriffen werden. | Modal + Passiv | |
+| … sollte(n) verboten / besteuert werden. | Modal + Passiv | Einwegplastik sollte verboten werden. |
+| In meinem Heimatland wurde … eingeführt. | Präteritum Passiv | In meinem Heimatland wurde 2019 eine Gebühr für Plastiktüten eingeführt. |
+| Seit … ist … verboten. | Zustandspassiv | Seit 2021 sind Plastikstrohhalme in der EU verboten. |
+| Unternehmen sind dazu aufgefordert, … zu … | zu + Inf. | Unternehmen sind dazu aufgefordert, umweltfreundliche Verpackungen zu entwickeln. |
+| Jeder Einzelne kann dazu beitragen, indem … | V-Ende | Jeder Einzelne kann dazu beitragen, indem er Mehrwegtaschen benutzt. |
+
+### Yasaklar hakkında görüş
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Verbote halte ich für sinnvoll, weil … | V-Ende | Verbote halte ich für sinnvoll, weil freiwillige Maßnahmen oft nicht ausreichen. |
+| Allein durch Verbote lässt sich das Problem jedoch nicht lösen. | | |
+| Entscheidend ist, dass … | V-Ende | Entscheidend ist, dass mehr Plastik recycelt wird. |
