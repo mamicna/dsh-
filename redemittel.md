@@ -338,3 +338,41 @@ Sütun „Satzbau“: kalıptan sonra fiilin nereye gittiği. **V2** = fiil heme
 | Verbote halte ich für sinnvoll, weil … | V-Ende | Verbote halte ich für sinnvoll, weil freiwillige Maßnahmen oft nicht ausreichen. |
 | Allein durch Verbote lässt sich das Problem jedoch nicht lösen. | | |
 | Entscheidend ist, dass … | V-Ende | Entscheidend ist, dass mehr Plastik recycelt wird. |
+
+## Gün 8 — Talep ve önlem bildirmek (Passiv mit Modalverben)
+
+### Giriş ve sonuçlar
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Die Folgen des Klimawandels sind bereits deutlich spürbar. | | |
+| Immer häufiger kommt es zu … (+ D) | | Immer häufiger kommt es zu Hitzewellen und Überschwemmungen. |
+| Wissenschaftler warnen davor, dass … | V-Ende | Wissenschaftler warnen davor, dass der Meeresspiegel weiter steigt. |
+
+### Politik önlemleri
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| … muss/müssen dringend … werden. | Modal + Passiv | Die CO₂-Emissionen müssen dringend gesenkt werden. |
+| … sollte(n) stärker gefördert werden. | Modal + Passiv | Erneuerbare Energien sollten stärker gefördert werden. |
+| Es muss dafür gesorgt werden, dass … | Passiv + V-Ende | Es muss dafür gesorgt werden, dass der öffentliche Verkehr günstiger wird. |
+| Außerdem könnte … eingeführt werden. | Modal + Passiv | Außerdem könnte eine CO₂-Steuer eingeführt werden. |
+| Die Politik ist gefordert, … zu … | zu + Inf. | Die Politik ist gefordert, klare Regeln zu schaffen. |
+
+### Bireysel katkı
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Auch im Alltag lässt sich viel tun. | sich lassen | |
+| Jeder Einzelne kann einen Beitrag leisten, indem … | V-Ende | Jeder Einzelne kann einen Beitrag leisten, indem er weniger Auto fährt. |
+| Viele Wege lassen sich mit dem Fahrrad zurücklegen. | sich lassen | |
+| Energie kann gespart werden, wenn … | Modal + Passiv + V-Ende | Energie kann gespart werden, wenn man das Licht ausschaltet. |
+
+### Sorumluluk ve sonuç
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Die größte Verantwortung tragen meiner Meinung nach … | V2 | Die größte Verantwortung tragen meiner Meinung nach die Industriestaaten. |
+| Das Problem ist nur lösbar, wenn … | -bar + V-Ende | Das Problem ist nur lösbar, wenn alle zusammenarbeiten. |
+| Es steht außer Frage, dass … | V-Ende | Es steht außer Frage, dass schnell gehandelt werden muss. |
+| Abschließend möchte ich betonen, dass … | V-Ende | Abschließend möchte ich betonen, dass keine Zeit verloren werden darf. |
