@@ -376,3 +376,39 @@ Sütun „Satzbau“: kalıptan sonra fiilin nereye gittiği. **V2** = fiil heme
 | Das Problem ist nur lösbar, wenn … | -bar + V-Ende | Das Problem ist nur lösbar, wenn alle zusammenarbeiten. |
 | Es steht außer Frage, dass … | V-Ende | Es steht außer Frage, dass schnell gehandelt werden muss. |
 | Abschließend möchte ich betonen, dass … | V-Ende | Abschließend möchte ich betonen, dass keine Zeit verloren werden darf. |
+
+## Gün 9 — Bir öneriyi değerlendirmek (Passiversatz ile)
+
+### Öneriyi tanıtmak
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Seit einiger Zeit wird darüber diskutiert, ob … | Passiv + V-Ende | Seit einiger Zeit wird darüber diskutiert, ob Busse und Bahnen kostenlos sein sollten. |
+| In … ist … bereits Realität. | | In Luxemburg ist der kostenlose Nahverkehr bereits Realität. |
+| Befürworter argumentieren, dass … | V-Ende | Befürworter argumentieren, dass mehr Menschen auf das Auto verzichten würden. |
+
+### Avantajlar (Passiversatz!)
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Dadurch ließe sich … reduzieren / vermeiden. | sich lassen (Konj. II) | Dadurch ließe sich der Autoverkehr deutlich reduzieren. |
+| … wäre für alle bezahlbar / erreichbar. | -bar | Mobilität wäre für alle bezahlbar. |
+| Ein weiterer Vorteil liegt darin, dass … | V-Ende | Ein weiterer Vorteil liegt darin, dass auch Menschen mit wenig Geld mobil wären. |
+
+### Dezavantajlar ve finansman
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Allerdings ist zu bedenken, dass … | sein zu + V-Ende | Allerdings ist zu bedenken, dass die Kosten enorm wären. |
+| Die Frage ist, wie sich … finanzieren ließe. | sich lassen + V-Ende | Die Frage ist, wie sich das System finanzieren ließe. |
+| … ist ohne … kaum umsetzbar / finanzierbar. | -bar | Ohne höhere Steuern ist das Konzept kaum finanzierbar. |
+| Es ist zu befürchten, dass … | sein zu + V-Ende | Es ist zu befürchten, dass die Busse überfüllt wären. |
+| Bevor …, müsste … ausgebaut werden. | Modal + Passiv | Bevor der Nahverkehr kostenlos wird, müsste das Netz ausgebaut werden. |
+
+### Görüş
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Meines Erachtens ist die Idee grundsätzlich zu begrüßen, aber … | sein zu | |
+| Sinnvoller wäre es meiner Meinung nach, … zu … | zu + Inf. | Sinnvoller wäre es meiner Meinung nach, günstige Monatstickets anzubieten. |
+| Unterm Strich lässt sich sagen, dass … | sich lassen + V-Ende | Unterm Strich lässt sich sagen, dass die Vorteile überwiegen. |
