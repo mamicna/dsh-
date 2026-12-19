@@ -180,7 +180,7 @@ Bugünkü metinlerde:
 | 1–2 | Metin (71 satır) + Lexik |
 | 3–5 | **Fragen und Aufgaben 1–7** (30 puan) |
 
-⚠ `TU-Braunschweig_2008-01_WiStr.pdf` dosyasını **açma**; Gün 11'de (yarın) kullanacağız.
+⚠ `TU-Braunschweig_2008-01_WiStr.pdf` dosyasını **açma**; ileriki günlerde WiStr çalışmasında (Gün 14 sonrası) kullanacağız.
 
 **Zaman:**
 - **0–10 dk:** Metni oku. Okurken bu hafta çalıştığın yapıların altını çiz:
