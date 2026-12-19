@@ -412,3 +412,39 @@ Sütun „Satzbau“: kalıptan sonra fiilin nereye gittiği. **V2** = fiil heme
 | Meines Erachtens ist die Idee grundsätzlich zu begrüßen, aber … | sein zu | |
 | Sinnvoller wäre es meiner Meinung nach, … zu … | zu + Inf. | Sinnvoller wäre es meiner Meinung nach, günstige Monatstickets anzubieten. |
 | Unterm Strich lässt sich sagen, dass … | sich lassen + V-Ende | Unterm Strich lässt sich sagen, dass die Vorteile überwiegen. |
+
+## Gün 10 — Varsayım ve öneriyle tartışmak (Konjunktiv II)
+
+### Giriş
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Immer mehr Unternehmen experimentieren mit … | | Immer mehr Unternehmen experimentieren mit der Vier-Tage-Woche. |
+| Doch was würde passieren, wenn …? | Konj. II + V-Ende | Doch was würde passieren, wenn alle nur noch vier Tage arbeiteten? |
+
+### Varsayımsal avantajlar
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Wenn es … gäbe, hätten … | Konj. II | Wenn es eine Vier-Tage-Woche gäbe, hätten die Menschen mehr Zeit für ihre Familie. |
+| Das hätte zur Folge, dass … | V-Ende | Das hätte zur Folge, dass die Mitarbeiter ausgeruhter und motivierter wären. |
+| Dadurch würde … steigen / sinken. | würde + Inf. | Dadurch würde die Zahl der Krankheitstage sinken. |
+| Unternehmen könnten davon profitieren, dass … | Konj. II + V-Ende | Unternehmen könnten davon profitieren, dass sie attraktiver für Fachkräfte wären. |
+
+### Varsayımsal sorunlar
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Allerdings wäre … in manchen Branchen kaum umsetzbar. | Konj. II + -bar | Allerdings wäre das Modell in Krankenhäusern kaum umsetzbar. |
+| Es bestünde die Gefahr, dass … | V-Ende | Es bestünde die Gefahr, dass der Arbeitsdruck an den restlichen Tagen steigt. |
+| Kleine Betriebe müssten … | Konj. II | Kleine Betriebe müssten zusätzliches Personal einstellen. |
+| Ohne … wäre das nicht möglich. | | Ohne mehr Personal wäre das nicht möglich. |
+
+### Kendi görüşün
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Ich persönlich würde gern …, weil … | würde + Inf. | Ich persönlich würde gern vier Tage arbeiten, weil ich dann mehr Zeit zum Lernen hätte. |
+| Es wäre sinnvoll, … zu … | zu + Inf. | Es wäre sinnvoll, das Modell zunächst in Pilotprojekten zu testen. |
+| An Stelle der Politik würde ich … | würde + Inf. | An Stelle der Politik würde ich flexible Lösungen fördern. |
+| Alles in allem wäre … eine Chance, wenn … | Konj. II + V-Ende | Alles in allem wäre die Vier-Tage-Woche eine Chance, wenn sie gut organisiert würde. |
