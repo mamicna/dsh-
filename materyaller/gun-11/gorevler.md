@@ -1,12 +1,11 @@
-# Gün 11 — Pazar, 20 Aralık 2026 (14:30–18:45)
+# Gün 11 — Pazartesi, 28 Aralık 2026 (8:30–12:30)
 
 | Saat | Beceri | Konu |
 | --- | --- | --- |
-| 14:30–15:30 | Grammatik | Infinitivsätze, um … zu / damit (ve ohne … zu, statt … zu) |
-| 15:30–16:30 | Lesen | Mainz (ISSK): „Auf der Suche nach der elektronischen Nase“ |
-| 16:30–17:30 | Hören | `02_Titelnummer_2.wma` (gerçek ses kaydı, 16 dk) |
-| 17:30–18:30 | Schreiben | Homeoffice |
-| 18:30–18:45 | Sprechen (Pazar) | Sesli konuşma pratiği (bölüm 5) |
+| 8:30–9:30 | Grammatik | Infinitivsätze, um … zu / damit (ve ohne … zu, statt … zu) |
+| 9:30–10:30 | Lesen | Mainz (ISSK): „Auf der Suche nach der elektronischen Nase“ |
+| 10:30–11:30 | Hören | `02_Titelnummer_2.wma` (gerçek ses kaydı, 16 dk) |
+| 11:30–12:30 | Schreiben | Homeoffice |
 
 Cevaplarını fotoğrafla gönder; ben metne çevirip `cevaplar/gun-11/` içine kaydederim. Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
 
@@ -14,7 +13,7 @@ Cevaplarını fotoğrafla gönder; ben metne çevirip `cevaplar/gun-11/` içine 
 > - *man muss tun **besser Zukunft zu haben*** → *man muss es tun, **um eine bessere Zukunft zu haben***
 > - *ein besser Leben **zu bauen*** → *sich ein besseres Leben **aufzubauen***
 > Amaç bildirirken **um … zu** kullanılır, **virgül** konur ve **zu + mastar en sona** gider; ayrılabilen fiilde *zu* ortaya girer (*auf**zu**bauen*). Dünkü Gün 10 Lesen'inde de amaç soruları (*Wozu?*) vardı.
-> Yarın (Pazartesi) **ilk deneme sınavı** var. Bu akşam erken yat!
+> Yarın (Salı) **ilk deneme sınavı** var. Bu akşam erken yat!
 
 ---
 
@@ -262,7 +261,9 @@ Schreiben Sie einen Text (ca. 250 Wörter) zum Thema **„Homeoffice – Zukunft
 
 ---
 
-## 5. Sprechen (15 dk, Pazar): Sesli konuşma pratiği
+## 5. Sprechen (15 dk, isteğe bağlı): Sesli konuşma pratiği
+
+> Plan yeniden düzenlendiği için bugün Pazar değil; bu bölüm isteğe bağlı. Vaktin kalırsa yap.
 
 Bugün sözlü sınavın **Kurzvortrag** (kısa sunum) bölümünü deniyoruz. Mainz sınavında bu bölüm en fazla 5 dakika sürüyor.
 

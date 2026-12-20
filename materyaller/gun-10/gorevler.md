@@ -1,12 +1,12 @@
-# Gün 10 — Cumartesi, 19 Aralık 2026 (8:00–13:00)
+# Gün 10 — Pazar, 27 Aralık 2026 (14:30–18:45)
 
 | Saat | Beceri | Konu |
 | --- | --- | --- |
-| 8:00–9:00 | Grammatik | Konjunktiv II |
-| 9:00–10:00 | Lesen | TU Braunschweig DSH 01-2008: „Produktivität bei VW“ |
-| 10:00–11:00 | Hören | FH Aachen MT 4: „Wirtschaftskrise und Innovation“ (T) |
-| 11:00–12:00 | Schreiben | Vier-Tage-Woche |
-| 12:00–13:00 | **Cumartesi tekrarı** | Hata defteri + kelimeler + haftalık gramer testi |
+| 14:30–15:30 | Grammatik | Konjunktiv II |
+| 15:30–16:30 | Lesen | TU Braunschweig DSH 01-2008: „Produktivität bei VW“ |
+| 16:30–17:30 | Hören | FH Aachen MT 4: „Wirtschaftskrise und Innovation“ (T) |
+| 17:30–18:30 | Schreiben | Vier-Tage-Woche |
+| 18:30–18:45 | Sprechen (Pazar) | Sesli konuşma pratiği (bölüm 5) |
 
 Cevaplarını fotoğrafla gönder; ben metne çevirip `cevaplar/gun-10/` içine kaydederim. Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
 
@@ -14,7 +14,6 @@ Cevaplarını fotoğrafla gönder; ben metne çevirip `cevaplar/gun-10/` içine 
 > - **Gün 5 (Präteritum):** Konjunktiv II formları Präteritum'dan türetilir (*war → wäre, hatte → hätte, kam → käme*).
 > - **Gün 1 ve 6 („fiil sonda“):** *wenn* cümlesinde çekimli fiil en sonda: *Wenn ich mehr Zeit **hätte**, …* (Gün 1'deki *Wenn **habe** ich Zeit* hatasının Konjunktiv versiyonu!)
 > - **Gün 8 (Modalverb + Passiv):** Metinlerde *hätte … werden können* gibi uzun zincirlerle karşılaşacaksın.
-> Bugün Cumartesi: Son saatte (bölüm 5) haftayı tekrar edeceğiz.
 
 ---
 
@@ -277,55 +276,16 @@ Schreiben Sie einen Text (ca. 250 Wörter) zum Thema **„Sollte die Vier-Tage-W
 
 ---
 
-## 5. Cumartesi tekrarı (12:00–13:00)
+## 5. Sprechen (15 dk, Pazar): Sesli konuşma pratiği
 
-Bu hafta 6 gramer konusu gördük (Gün 4–9) ve bugünle 7 oldu. Bu saat, bunları pekiştirmek için.
+Bugün sözlü sınavda sık gelen bir soru tipini deniyoruz: **„Was wäre, wenn …?“** Konjunktiv II'yi konuşurken kullanmak.
 
-### 5.1 Hata defteri (15 dk)
+1. **Hazırlık (3 dk):** Az önce yazdığın metne **bakmadan** şu üç soru için 2–3 anahtar kelime not al:
+   - *Was würden Sie mit einem freien Tag pro Woche machen?*
+   - *Wäre eine Vier-Tage-Woche auch für Studierende sinnvoll? Warum (nicht)?*
+   - *Was würde sich für Unternehmen ändern, wenn alle nur vier Tage arbeiten würden?*
+2. **Kayıt (2–3 dk):** Telefonuna kaydet. Her cevapta en az bir **Konjunktiv II** (*wäre, hätte, würde … + Infinitiv, könnte*) ve bir **wenn**-cümlesi kullan.
+3. **Dinleme (5 dk):** Kaydı dinle. 3 hata bul (*wenn*-cümlesinde fiil sonda mı, *würde* + Infinitiv sonda mı, artikel).
+4. **Tekrar (3 dk):** 3 hatayı düzelterek tekrar konuş.
 
-1. `hata-defteri.md`'yi aç. Gün 1'den 25 hata var.
-2. Her satırda **„Doğru“** sütununu kapat ve **„Yanlış“** cümleyi kendin düzeltmeye çalış.
-3. Hâlâ zorlandığın 5 hatayı bir kâğıda yaz. Önümüzdeki hafta her gün bir kez oku.
-
-> Şu ana kadar sadece Gün 1'in cevapları kontrol edildi. Gün 2–9'un cevaplarını gönderirsen hata defteri büyür ve tekrar daha etkili olur. Fotoğrafları istediğin zaman gönderebilirsin, hepsini kontrol ederim.
-
-### 5.2 Kelimeler (15 dk)
-
-1. `kelimeler.md` → Gün 1'deki 27 kelime. **Türkçe sütununu kapat**, Almanca kelimenin anlamını söyle.
-2. Bu hafta her Lesen'de 10 kelime seçmiştin (Gün 4–10, ~70 kelime). Bunları da tekrar et.
-3. Bilmediklerini bana fotoğrafla gönder, `kelimeler.md` tablosuna eklerim.
-
-### 5.3 Haftalık gramer testi (25 dk)
-
-Bu hafta çalıştığın konulardan 15 karışık soru (çözümler `cozumler.md`'de):
-
-**Sıfat çekimi (Gün 4)**
-1. Wir brauchen ein___ schnell___ Lösung für d___ groß___ Problem.
-2. Bei schlecht___ Wetter fahren viel___ Menschen mit d___ öffentlich___ Verkehr.
-
-**Perfekt / Präteritum / Plusquamperfekt (Gün 5)**
-3. Nachdem der Werksleiter das Team ___ (gründen), ___ (steigen) die Produktivität.
-4. Die Touristen ___ (Perfekt: kommen) mit dem Flugzeug.
-
-**Relativsätze (Gün 6)**
-5. Das ist die Arbeiterin, ___ Arbeitsplatz jetzt aufgeräumt ist.
-6. Die Experten, mit ___ wir gesprochen haben, sind optimistisch.
-
-**Passiv (Gün 7)**
-7. Man produziert viele Autos in Kassel. → Passiv: ___
-8. Man hat die Fabrik umgestaltet. → Perfekt Passiv: ___
-
-**Passiv mit Modalverben (Gün 8)**
-9. Man muss die Kosten senken. → ___
-10. …, dass man das Problem lösen kann. → …, dass das Problem ___
-
-**Passiversatz (Gün 9)**
-11. Die Produktion kann verbessert werden. → (sich lassen) ___
-12. Die Teile müssen pünktlich geliefert werden. → (sein + zu) ___
-
-**Konjunktiv II (Gün 10)**
-13. Ich habe kein Auto. Ich fahre mit dem Bus. → Wenn ___
-14. Es ___ (sein) besser, wenn wir früher anfangen ___ (würden).
-15. Wenn VW früher reagiert ___, ___ das Werk weniger Probleme gehabt.
-
-**5 dk:** Yanlışlarını say. En çok yanlış yaptığın konuyu bana yaz; önümüzdeki hafta o konuya ek alıştırma eklerim.
+**Gönder (isteğe bağlı):** Fark ettiğin 3 hata.

@@ -1,14 +1,14 @@
-# Gün 3 — Cumartesi, 12 Aralık 2026 (8:00–13:00)
+# Gün 3 — Pazar, 20 Aralık 2026 (14:30–18:45)
 
-> 10.12 ve 11.12'de çalışılamadığı için bu gün iki gün kaydırıldı.
+> Gün 3–11 o tarihlerde yapılamadığı için plan 20.12.2026'dan itibaren buradan yeniden başlıyor. Bugün Pazar: son 15 dakika sesli konuşma pratiği (bölüm 5).
 
 | Saat | Beceri | Konu |
 | --- | --- | --- |
-| 8:00–9:00 | Grammatik | Kasus ve Präpositionen |
-| 9:00–10:00 | Lesen | TU Braunschweig DSH 7-2005: „Telefonieren übers Internet“ |
-| 10:00–11:00 | Hören | DW Top-Thema: sayılar ve rakamlar |
-| 11:00–12:00 | Schreiben | Wohnheim oder WG? |
-| 12:00–13:00 | Tekrar (Cumartesi) | Hata defteri + kelime listesi (aşağıda, bölüm 5) |
+| 14:30–15:30 | Grammatik | Kasus ve Präpositionen |
+| 15:30–16:30 | Lesen | TU Braunschweig DSH 7-2005: „Telefonieren übers Internet“ |
+| 16:30–17:30 | Hören | DW Top-Thema: sayılar ve rakamlar |
+| 17:30–18:30 | Schreiben | Wohnheim oder WG? |
+| 18:30–18:45 | Sprechen (Pazar) | Sesli konuşma pratiği (bölüm 5) |
 
 Cevaplarını fotoğrafla gönder; ben metne çevirip `cevaplar/gun-03/` içine kaydederim. Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
 
@@ -313,17 +313,16 @@ Schreiben Sie einen Text (ca. 250 Wörter) zum Thema **„Wohnheim oder WG?“**
 
 ---
 
-## 5. Cumartesi tekrarı (60 dk): Hata defteri + kelimeler
+## 5. Sprechen (15 dk, Pazar): Sesli konuşma pratiği
 
-**1. Hata defteri (30 dk):** `hata-defteri.md` dosyasını aç.
-- Her satırda sadece **„Yanlış“** sütununa bak, doğrusunu kâğıda kendin yaz; sonra „Doğru“ sütunuyla karşılaştır.
-- Hâlâ yanlış yaptıklarını işaretle; bunlar haftaya tekrar sorulacak.
-- En sık tekrar eden 3 kuralı (örneğin *deshalb + V2*, *Nebensatz → fiil sonda*, *virgül*) bir kâğıda büyük harflerle yaz ve masana as.
+DSH'nin sözlü bölümünde (mündliche Prüfung) bir konu hakkında birkaç dakika konuşman beklenir. Bugün bunun ilk denemesini yapıyoruz.
 
-**2. Kelimeler (30 dk):** `kelimeler.md` dosyasını aç.
-- Türkçe sütununu kapat; Almanca kelimeden anlamı söyle.
-- Sonra tersi: Türkçeden Almancaya, **artikeli ve çoğuluyla** birlikte.
-- Bilemediklerini işaretle; her biriyle kendi cümleni kur (en az 5 cümle).
-- Bugünkü Lesen'den gelen yeni kelimeleri de ekle.
+1. **Hazırlık (3 dk):** Az önce yazdığın metne **bakmadan** şu üç soruyu düşün ve her biri için 2–3 anahtar kelime not al:
+   - *Wo wohnen Sie zurzeit, und wie gefällt es Ihnen?*
+   - *Würden Sie lieber in einem Wohnheim oder in einer WG wohnen? Warum?*
+   - *Was ist für Studierende bei der Wohnungssuche am wichtigsten?*
+2. **Kayıt (2–3 dk):** Telefonunun ses kaydedicisini aç ve üç soruyu sırayla cevapla. Durmadan konuşmaya çalış; hata yapman önemli değil. Bugünkü konudan en az 3 edat kullan (*in einer WG, mit Mitbewohnern, für Studierende, wegen der Miete*).
+3. **Dinleme (5 dk):** Kaydı dinle. Fark ettiğin 3 hatayı (fiil yeri, artikel, edattan sonraki hâl) not et.
+4. **Tekrar (3 dk):** Aynı soruları bu 3 hatayı düzelterek bir kez daha cevapla.
 
-**Gönder:** Hâlâ yanlış yaptığın hata defteri satırları ve kurduğun 5 cümle.
+**Gönder (isteğe bağlı):** Fark ettiğin 3 hata. (Ses kaydını gönderemezsin; sadece notlarını yaz.)

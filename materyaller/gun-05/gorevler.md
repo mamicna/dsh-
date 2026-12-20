@@ -1,11 +1,11 @@
-# Gün 5 — Pazartesi, 14 Aralık 2026 (8:30–12:30)
+# Gün 5 — Salı, 22 Aralık 2026 (9:00–13:00)
 
 | Saat | Beceri | Konu |
 | --- | --- | --- |
-| 8:30–9:30 | Grammatik | Perfekt, Präteritum, Plusquamperfekt |
-| 9:30–10:30 | Lesen | TU Braunschweig 07-2006: „Sicherheit bei Zügen“ |
-| 10:30–11:30 | Hören | HTW Berlin: „Ende der Telefonkultur?“ (T, transkriptli) |
-| 11:30–12:30 | Schreiben | Tourismus: Chance oder Problem? |
+| 9:00–10:00 | Grammatik | Perfekt, Präteritum, Plusquamperfekt |
+| 10:00–11:00 | Lesen | TU Braunschweig 07-2006: „Sicherheit bei Zügen“ |
+| 11:00–12:00 | Hören | HTW Berlin: „Ende der Telefonkultur?“ (T, transkriptli) |
+| 12:00–13:00 | Schreiben | Tourismus: Chance oder Problem? |
 
 Cevaplarını fotoğrafla gönder; ben metne çevirip `cevaplar/gun-05/` içine kaydederim. Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
 

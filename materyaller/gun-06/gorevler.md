@@ -1,4 +1,4 @@
-# Gün 6 — Salı, 15 Aralık 2026 (9:00–13:00)
+# Gün 6 — Çarşamba, 23 Aralık 2026 (9:00–13:00)
 
 | Saat | Beceri | Konu |
 | --- | --- | --- |

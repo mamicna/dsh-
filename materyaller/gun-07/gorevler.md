@@ -1,11 +1,11 @@
-# Gün 7 — Çarşamba, 16 Aralık 2026 (9:00–13:00)
+# Gün 7 — Perşembe, 24 Aralık 2026 (15:00–19:00)
 
 | Saat | Beceri | Konu |
 | --- | --- | --- |
-| 9:00–10:00 | Grammatik | Vorgangspassiv ve Zustandspassiv |
-| 10:00–11:00 | Lesen | Halle: „Abholzung und Vertreibung – ein lohnendes Geschäft“ (Palmöl) |
-| 11:00–12:00 | Hören | Heidelberg: „Invasionsbiologie“ (T, transkriptli) |
-| 12:00–13:00 | Schreiben | Plastikmüll |
+| 15:00–16:00 | Grammatik | Vorgangspassiv ve Zustandspassiv |
+| 16:00–17:00 | Lesen | Halle: „Abholzung und Vertreibung – ein lohnendes Geschäft“ (Palmöl) |
+| 17:00–18:00 | Hören | Heidelberg: „Invasionsbiologie“ (T, transkriptli) |
+| 18:00–19:00 | Schreiben | Plastikmüll |
 
 Cevaplarını fotoğrafla gönder; ben metne çevirip `cevaplar/gun-07/` içine kaydederim. Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
 

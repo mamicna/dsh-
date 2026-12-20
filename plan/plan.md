@@ -1,6 +1,6 @@
 # 30 Günlük DSH Planı
 
-- Süre: 8 Aralık 2026 – 8 Ocak 2027 (10.12 ve 11.12 çalışılamadı; Gün 3'ten itibaren plan iki gün kaydırıldı)
+- Süre: 8 Aralık 2026 – 16 Ocak 2027 (Gün 3–11 o tarihlerde yapılamadı; 20.12.2026'dan itibaren Gün 3'ten yeniden başlandı)
 - Günde 4 saat: Grammatik, Lesen, Hören, Schreiben (1'er saat)
 - Gramer B1'den başlar.
 - Sınav tarihi: henüz belli değil.
@@ -32,34 +32,34 @@ Kısaltmalar: **BS** TU Braunschweig (`TU-Braunschweig_…` dosyaları; derleme 
 | --- | --- | --- | --- | --- | --- |
 | 1 | Sa 8.12 | Haupt- ve Nebensatz dizilişi | Kendi metnimiz: Einstieg ins Studium | DW Top-Thema | Mein Studienwunsch (seviye tespiti) |
 | 2 | Ça 9.12 | weil, obwohl, deshalb, trotzdem | Heidelberg: Generation Z | DW Top-Thema | Vor- und Nachteile des Alleinwohnens |
-| 3 | Ct 12.12 | Kasus ve Präpositionen | BS 7-2005: Telefonieren übers Internet | DW Top-Thema | Wohnheim oder WG? |
-| 4 | Pz 13.12 | Adjektivdeklination | FH Aachen MT 10: Marathonlauf | DW Top-Thema | Sport im Alltag |
-| 5 | Pt 14.12 | Perfekt, Präteritum, Plusquamperfekt | BS 7-2006: Sicherheit bei Zügen | HTW Berlin: Ende der Telefonkultur? (T) | Tourismus: Chance oder Problem? |
-| 6 | Sa 15.12 | Relativsätze | HTW Berlin LV | DW Top-Thema | Soziale Medien |
-| 7 | Ça 16.12 | Vorgangs- ve Zustandspassiv | Halle: Abholzung / Palmöl | Heidelberg: Invasionsbiologie (T) | Plastikmüll |
-| 8 | Pe 17.12 | Passiv mit Modalverben | FH Aachen MT 4: Terra Preta | DW Top-Thema | Maßnahmen gegen den Klimawandel |
-| 9 | Cu 18.12 | Passiversatz | BS 3-2008: Containerschifffahrt | HKA: Flug ins All (T, çözümlü) | Kostenloser Nahverkehr |
-| 10 | Ct 19.12 | Konjunktiv II | BS 01-2008: Produktivität bei VW | FH Aachen MT 4: Wirtschaftskrise und Innovation (T) | Vier-Tage-Woche |
-| 11 | Pz 20.12 | Infinitivsätze, damit / um … zu | Mainz: Elektronische Nase (çözümlü) | `02_Titelnummer_2.wma` (S) | Homeoffice |
-| 12 | Pt 21.12 | Genitiv ve Genitivpräpositionen | **Deneme:** Die neue Arbeitswelt (LV + WiStr) | **Deneme:** Wie wirkt ein Lächeln (S) | Grafik: Redemittel |
-| 13 | Sa 22.12 | n-Deklination, Verben mit Präpositionen | LMU München LV | Mainz: EU-Binnenmarkt (T, çözümlü) | Studiengebühren |
-| 14 | Ça 23.12 | Nominalisierung | BS 1-2006: Unternehmen Forschung | LMU München: Stauforschung (T) | Grafik: Studierendenzahlen |
-| 15 | Pe 24.12 | Verbalisierung | BS 3-2007: Pionier der Energiebranche | 🔜 | KI im Studium |
-| 16 | Cu 25.12 | Nominal ↔ verbal: kausal, konzessiv | Kaiserslautern: Drohnen in der Energiebranche | 🔜 | Erneuerbare Energien |
-| 17 | Ct 26.12 | Nominal ↔ verbal: temporal, modal, final | BS 9-2006: Autotransportschiff / Ballastwasser | 🔜 | Vegetarische Mensa |
-| 18 | Pz 27.12 | Partizip I ve II als Adjektiv | HKA: Dunkle Infrastruktur | 🔜 | Ehrenamt |
-| 19 | Pt 28.12 | Erweiterte Partizipialattribute | BS 9-2007: Der achte Ozean | 🔜 | **FH Aachen MT 10, s. 13:** Mehrgenerationenwohnen |
-| 20 | Sa 29.12 | Partizipialattribut ↔ Relativsatz | BS 07-2006 WiStr + BS derlemesinden kalan bir sınav | 🔜 | Fachkräftemangel |
-| 21 | Ça 30.12 | Konjunktiv I, indirekte Rede | BS derlemesinden kalan bir sınav | 🔜 | Fake News |
-| 22 | Pe 31.12 | Subjektive Modalverben | FH Aachen DSH 5 (taranmış) | 🔜 | Stress im Studium |
-| 23 | Cu 1.1 | Nomen-Verb-Verbindungen | FH Aachen DSH 5 (taranmış) | 🔜 | **Heidelberg TP:** Bargeld abschaffen? |
-| 24 | Ct 2.1 | Pronominaladverbien, Verweiswörter | Göttingen (online) LV | 🔜 | Mehrsprachigkeit |
-| 25 | Pz 3.1 | Zweiteilige Konnektoren, je … desto | Göttingen (online) LV | 🔜 | Grafik: Stadt und Land |
-| 26 | Pt 4.1 | **Deneme:** ESSEN grammatik | **Tam deneme:** Sitzen ist das neue Rauchen | **Tam deneme:** `hv-beispielprüfung_vortrag.mp3` (S) | **Deneme:** Benotung von Lehrern (70 dk) |
-| 27 | Sa 5.1 | Zayıf konular | Hata analizi (Gün 26) | Hata analizi + 🔜 | Deneme yazısını yeniden yaz |
-| 28 | Ça 6.1 | Passiv ve Passiversatz tekrarı | Karışık (BS WiStr çözümlü) | 🔜 | **TP:** Der Konsum von Drogen |
-| 29 | Pe 7.1 | **Deneme:** Greifswald WiStr | **Tam deneme:** Greifswald LV | **Tam deneme:** Greifswald + `Hörtext Wirkung von Nachrichten.m4a` (S) | **Deneme:** Greifswald TP (70 dk) |
-| 30 | Cu 8.1 | Hata defteri tekrarı | Hata analizi | Hata analizi | Son yazıya geri bildirim |
+| 3 | Pz 20.12 | Kasus ve Präpositionen | BS 7-2005: Telefonieren übers Internet | DW Top-Thema | Wohnheim oder WG? |
+| 4 | Pt 21.12 | Adjektivdeklination | FH Aachen MT 10: Marathonlauf | DW Top-Thema | Sport im Alltag |
+| 5 | Sa 22.12 | Perfekt, Präteritum, Plusquamperfekt | BS 7-2006: Sicherheit bei Zügen | HTW Berlin: Ende der Telefonkultur? (T) | Tourismus: Chance oder Problem? |
+| 6 | Ça 23.12 | Relativsätze | HTW Berlin LV | DW Top-Thema | Soziale Medien |
+| 7 | Pe 24.12 | Vorgangs- ve Zustandspassiv | Halle: Abholzung / Palmöl | Heidelberg: Invasionsbiologie (T) | Plastikmüll |
+| 8 | Cu 25.12 | Passiv mit Modalverben | FH Aachen MT 4: Terra Preta | DW Top-Thema | Maßnahmen gegen den Klimawandel |
+| 9 | Ct 26.12 | Passiversatz | BS 3-2008: Containerschifffahrt | HKA: Flug ins All (T, çözümlü) | Kostenloser Nahverkehr |
+| 10 | Pz 27.12 | Konjunktiv II | BS 01-2008: Produktivität bei VW | FH Aachen MT 4: Wirtschaftskrise und Innovation (T) | Vier-Tage-Woche |
+| 11 | Pt 28.12 | Infinitivsätze, damit / um … zu | Mainz: Elektronische Nase (çözümlü) | `02_Titelnummer_2.wma` (S) | Homeoffice |
+| 12 | Sa 29.12 | Genitiv ve Genitivpräpositionen | **Deneme:** Die neue Arbeitswelt (LV + WiStr) | **Deneme:** Wie wirkt ein Lächeln (S) | Grafik: Redemittel |
+| 13 | Ça 30.12 | n-Deklination, Verben mit Präpositionen | LMU München LV | Mainz: EU-Binnenmarkt (T, çözümlü) | Studiengebühren |
+| 14 | Pe 31.12 | Nominalisierung | BS 1-2006: Unternehmen Forschung | LMU München: Stauforschung (T) | Grafik: Studierendenzahlen |
+| 15 | Cu 1.1 | Verbalisierung | BS 3-2007: Pionier der Energiebranche | 🔜 | KI im Studium |
+| 16 | Ct 2.1 | Nominal ↔ verbal: kausal, konzessiv | Kaiserslautern: Drohnen in der Energiebranche | 🔜 | Erneuerbare Energien |
+| 17 | Pz 3.1 | Nominal ↔ verbal: temporal, modal, final | BS 9-2006: Autotransportschiff / Ballastwasser | 🔜 | Vegetarische Mensa |
+| 18 | Pt 4.1 | Partizip I ve II als Adjektiv | HKA: Dunkle Infrastruktur | 🔜 | Ehrenamt |
+| 19 | Sa 5.1 | Erweiterte Partizipialattribute | BS 9-2007: Der achte Ozean | 🔜 | **FH Aachen MT 10, s. 13:** Mehrgenerationenwohnen |
+| 20 | Ça 6.1 | Partizipialattribut ↔ Relativsatz | BS 07-2006 WiStr + BS derlemesinden kalan bir sınav | 🔜 | Fachkräftemangel |
+| 21 | Pe 7.1 | Konjunktiv I, indirekte Rede | BS derlemesinden kalan bir sınav | 🔜 | Fake News |
+| 22 | Cu 8.1 | Subjektive Modalverben | FH Aachen DSH 5 (taranmış) | 🔜 | Stress im Studium |
+| 23 | Ct 9.1 | Nomen-Verb-Verbindungen | FH Aachen DSH 5 (taranmış) | 🔜 | **Heidelberg TP:** Bargeld abschaffen? |
+| 24 | Pz 10.1 | Pronominaladverbien, Verweiswörter | Göttingen (online) LV | 🔜 | Mehrsprachigkeit |
+| 25 | Pt 11.1 | Zweiteilige Konnektoren, je … desto | Göttingen (online) LV | 🔜 | Grafik: Stadt und Land |
+| 26 | Sa 12.1 | **Deneme:** ESSEN grammatik | **Tam deneme:** Sitzen ist das neue Rauchen | **Tam deneme:** `hv-beispielprüfung_vortrag.mp3` (S) | **Deneme:** Benotung von Lehrern (70 dk) |
+| 27 | Ça 13.1 | Zayıf konular | Hata analizi (Gün 26) | Hata analizi + 🔜 | Deneme yazısını yeniden yaz |
+| 28 | Pe 14.1 | Passiv ve Passiversatz tekrarı | Karışık (BS WiStr çözümlü) | 🔜 | **TP:** Der Konsum von Drogen |
+| 29 | Cu 15.1 | **Deneme:** Greifswald WiStr | **Tam deneme:** Greifswald LV | **Tam deneme:** Greifswald + `Hörtext Wirkung von Nachrichten.m4a` (S) | **Deneme:** Greifswald TP (70 dk) |
+| 30 | Ct 16.1 | Hata defteri tekrarı | Hata analizi | Hata analizi | Son yazıya geri bildirim |
 
 ### Kurallar
 
@@ -67,7 +67,7 @@ Kısaltmalar: **BS** TU Braunschweig (`TU-Braunschweig_…` dosyaları; derleme 
 - **Gerçek sınav metinleri 60 dakikaya sığmaz** (sınavda LV + WiStr 90 dk). Lesen saatinde sadece LV sorularını yap. Gün 14'ten itibaren aynı metnin **WiStr** bölümünü ertesi günün Grammatik saatinin son 25 dakikasında çöz.
 - **(T) transkriptli Hören:** Hazırlanırken soruları ve metni ayrı dosyalara ayıracağım. Metni tablette sesli okut (Google „Okuma modu“ / Reading mode ya da herhangi bir TTS uygulaması). İlk dinlemede metne bakma.
 - **🔜 günleri:** Göndereceğin Hören kaynaklarıyla dolacak. Kaynak gelmezse yedek: DW Alltagsdeutsch ya da önceki bir Hören metnini dikte (Diktat) olarak tekrar.
-- **Cumartesi** (Gün 3, 10, 17, 24): son saat hata defteri ve kelime tekrarı.
+- **Cumartesi** (Gün 9, 16, 23, 30): son saat hata defteri ve kelime tekrarı.
 
 ## Kaynaklar
 

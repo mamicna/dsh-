@@ -1,4 +1,4 @@
-# Gün 8 — Perşembe, 17 Aralık 2026 (15:00–19:00)
+# Gün 8 — Cuma, 25 Aralık 2026 (15:00–19:00)
 
 | Saat | Beceri | Konu |
 | --- | --- | --- |

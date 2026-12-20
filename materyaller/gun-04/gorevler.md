@@ -1,12 +1,11 @@
-# Gün 4 — Pazar, 13 Aralık 2026 (14:30–18:45)
+# Gün 4 — Pazartesi, 21 Aralık 2026 (8:30–12:30)
 
 | Saat | Beceri | Konu |
 | --- | --- | --- |
-| 14:30–15:30 | Grammatik | Adjektivdeklination (sıfat çekimi) |
-| 15:30–16:30 | Lesen | FH Aachen DSH Modelltest 10: „Der Marathonlauf“ |
-| 16:30–17:30 | Hören | DW Top-Thema: bir konuşmanın yapısını tanımak |
-| 17:30–18:30 | Schreiben | Sport im Alltag |
-| 18:30–18:45 | Sprechen (Pazar) | Sesli konuşma pratiği (bölüm 5) |
+| 8:30–9:30 | Grammatik | Adjektivdeklination (sıfat çekimi) |
+| 9:30–10:30 | Lesen | FH Aachen DSH Modelltest 10: „Der Marathonlauf“ |
+| 10:30–11:30 | Hören | DW Top-Thema: bir konuşmanın yapısını tanımak |
+| 11:30–12:30 | Schreiben | Sport im Alltag |
 
 Cevaplarını fotoğrafla gönder; ben metne çevirip `cevaplar/gun-04/` içine kaydederim. Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
 
@@ -291,7 +290,9 @@ Schreiben Sie einen Text (ca. 250 Wörter) zum Thema **„Sport im Alltag“**. 
 
 ---
 
-## 5. Sprechen (15 dk, Pazar): Sesli konuşma pratiği
+## 5. Sprechen (15 dk, isteğe bağlı): Sesli konuşma pratiği
+
+> Plan yeniden düzenlendiği için bugün Pazar değil; bu bölüm isteğe bağlı. Vaktin kalırsa yap.
 
 DSH'nin sözlü bölümünde (mündliche Prüfung) bir konu hakkında birkaç dakika konuşman beklenir. Bugün bunun ilk denemesini yapacağız.
 
