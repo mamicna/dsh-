@@ -448,3 +448,39 @@ Sütun „Satzbau“: kalıptan sonra fiilin nereye gittiği. **V2** = fiil heme
 | Es wäre sinnvoll, … zu … | zu + Inf. | Es wäre sinnvoll, das Modell zunächst in Pilotprojekten zu testen. |
 | An Stelle der Politik würde ich … | würde + Inf. | An Stelle der Politik würde ich flexible Lösungen fördern. |
 | Alles in allem wäre … eine Chance, wenn … | Konj. II + V-Ende | Alles in allem wäre die Vier-Tage-Woche eine Chance, wenn sie gut organisiert würde. |
+
+## Gün 11 — Bir çalışma modelini tartışmak (um … zu / damit ile)
+
+### Giriş
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Seit … ist … für viele Menschen selbstverständlich geworden. | Perfekt | Seit der Pandemie ist das Homeoffice für viele Menschen selbstverständlich geworden. |
+| Inzwischen stellt sich jedoch die Frage, ob … | V-Ende | Inzwischen stellt sich jedoch die Frage, ob dieses Modell Zukunft hat. |
+
+### Avantajlar (amaç bildirme)
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Viele arbeiten zu Hause, um … zu … | um … zu | Viele arbeiten zu Hause, um den langen Arbeitsweg zu vermeiden. |
+| Man hat die Möglichkeit, … zu … | zu + Inf. | Man hat die Möglichkeit, die Arbeitszeit flexibel einzuteilen. |
+| Arbeitgeber sparen Büroflächen, … | | Arbeitgeber sparen Büroflächen und damit Kosten. |
+| Das trägt dazu bei, … zu … | zu + Inf. | Das trägt dazu bei, Familie und Beruf besser zu vereinbaren. |
+
+### Dezavantajlar
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Es fällt vielen schwer, … zu … | zu + Inf. | Es fällt vielen schwer, Arbeit und Freizeit zu trennen. |
+| Ohne … zu …, fühlen sich viele isoliert. | ohne … zu | Ohne die Kollegen persönlich zu treffen, fühlen sich viele isoliert. |
+| Statt … zu …, … | statt … zu | Statt sich kurz im Büro abzusprechen, schreibt man lange E-Mails. |
+| Unternehmen müssen investieren, damit … | damit + V-Ende | Unternehmen müssen in Technik investieren, damit die Mitarbeiter sicher arbeiten können. |
+
+### İdeal model ve sonuç
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Ideal wäre meiner Meinung nach … | Konj. II | Ideal wäre meiner Meinung nach ein hybrides Modell. |
+| …, damit sowohl … als auch … profitieren. | damit + V-Ende | …, damit sowohl die Mitarbeiter als auch die Firmen profitieren. |
+| Um … zu …, sollten Unternehmen … | um … zu + V1 | Um den Teamgeist zu stärken, sollten Unternehmen feste Bürotage einführen. |
+| Abschließend lässt sich sagen, dass … | sich lassen + V-Ende | Abschließend lässt sich sagen, dass das Homeoffice bleiben wird. |
