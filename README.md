@@ -9,7 +9,7 @@
 | `plan/` | 30 günlük plan, saatler, kaynaklar |
 | `materyaller/gun-XX/` | O günün görevleri (`gorevler.md`) ve çözümler (`cozumler.md`, görevi bitirmeden açma) |
 | `cevaplar-mami/gun-XX/` | Mami'nin cevapları ve geri bildirimleri |
-| `cevaplar-enes/gun-XX/` | Enes'in cevapları ve geri bildirimleri (nasıl yükleneceği: `cevaplar-enes/README.md`) |
+| `cevaplar-enes/gun-XX/` | Enes'in cevapları ve geri bildirimleri (Mami fotoğrafları gönderir; ayrıntı: `cevaplar-enes/README.md`) |
 | `hata-defteri-mami.md` | Mami'nin hataları; Cumartesi son saat ve Gün 27/30'da tekrar |
 | `hata-defteri-enes.md` | Enes'in hataları |
 | `kelimeler.md` | Bütün günlerin kelimeleri |

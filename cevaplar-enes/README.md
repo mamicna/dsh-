@@ -2,13 +2,11 @@
 
 Bu klasör sadece Enes'in cevapları içindir. Mami'nin cevapları `cevaplar-mami/` klasöründe; ikisi birbirine karışmaz.
 
-## Cevap nasıl yüklenir
+## Cevaplar nasıl gelir
 
-1. O günün görevleri: `materyaller/gun-XX/gorevler.md` (Gün 1'den başla). Çözümler `cozumler.md`'de; görevi bitirmeden açma.
-2. Cevaplarını kâğıda yaz, fotoğrafını çek.
-3. GitHub'da `cevaplar-enes/gun-XX/` klasörüne gir → **Add file → Upload files** → fotoğrafları sürükle → **Commit changes**.
-   - Fotoğraf adına bölümü yazarsan iyi olur: `grammatik.jpg`, `lesen.jpg`, `hoeren.jpg`, `schreiben.jpg`.
-   - İstersen fotoğraf yerine doğrudan metin dosyası (`grammatik.md` vb.) da yükleyebilirsin.
-4. Kontrolden sonra metne çevrilmiş cevaplar ve `geri-bildirim.md` aynı klasöre, hatalar `hata-defteri-enes.md`'ye yazılır.
+1. Enes o günün görevlerini `materyaller/gun-XX/gorevler.md` dosyasından yapar (Gün 1'den başlar). Çözümler `cozumler.md`'de; görevi bitirmeden açma.
+2. Cevaplarını kâğıda yazar, fotoğrafını Mami'ye gönderir.
+3. Mami, Enes'in fotoğraflarını kendi cevaplarıyla birlikte Claude'a gönderir ve hangisinin Enes'e ait olduğunu belirtir.
+4. Claude fotoğrafları metne çevirir ve kontrol eder. Sonuçlar bu klasöre yazılır: `gun-XX/grammatik.md`, `gun-XX/lesen.md`, … ve `gun-XX/geri-bildirim.md`. Hatalar `hata-defteri-enes.md`'ye eklenir. Fotoğraflar saklanmaz.
 
 Not: Materyallerdeki „Dünden ders“ notları Mami'nin hatalarına göre yazıldı; Enes için ayrıca geri bildirim `geri-bildirim.md` dosyasında olacak.
