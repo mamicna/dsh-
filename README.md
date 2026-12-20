@@ -19,5 +19,5 @@
 
 1. `materyaller/gun-XX/gorevler.md` dosyasını aç.
 2. Dört görevi sırayla yap (her biri 60 dk).
-3. Cevaplarını kendi klasörüne yükle: `cevaplar-mami/gun-XX/` ya da `cevaplar-enes/gun-XX/` (fotoğraf da olur).
+3. Cevapların fotoğrafını sohbete gönder (Enes'inkiler de Mami üzerinden, „Enes“ diye belirterek); metne çevrilip `cevaplar-mami/gun-XX/` ya da `cevaplar-enes/gun-XX/` içine kaydedilir.
 4. Kontrol ve geri bildirim gelince hatalar kendi hata defterine eklenir: `hata-defteri-mami.md` / `hata-defteri-enes.md`.
