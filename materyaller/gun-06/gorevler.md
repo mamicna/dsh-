@@ -7,7 +7,7 @@
 | 11:00–12:00 | Hören | DW Top-Thema: ayrıntı soruları ve tablo doldurma |
 | 12:00–13:00 | Schreiben | Soziale Medien |
 
-Cevaplarını fotoğrafla gönder; ben metne çevirip `cevaplar/gun-06/` içine kaydederim. Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
+Cevaplar: Mami → `cevaplar-mami/gun-06/`, Enes → `cevaplar-enes/gun-06/` (fotoğraf yükle veya gönder; metne çevrilip kontrol edilir). Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
 
 > **Dünden ders:** Gün 2–5'in cevapları henüz gelmedi. Bugünkü konu Gün 1'deki iki hatayla ilgili:
 > - **Virgül:** Relativsatz bir Nebensatz'tır, bu yüzden önüne (ve bitiyorsa arkasına) **virgül** gelir. Gün 1'de virgülü 5 kez unutmuştun (*Ich hoffe dass …*).

@@ -7,7 +7,7 @@
 | 11:00–12:00 | Hören | HTW Berlin: „Ende der Telefonkultur?“ (T, transkriptli) |
 | 12:00–13:00 | Schreiben | Tourismus: Chance oder Problem? |
 
-Cevaplarını fotoğrafla gönder; ben metne çevirip `cevaplar/gun-05/` içine kaydederim. Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
+Cevaplar: Mami → `cevaplar-mami/gun-05/`, Enes → `cevaplar-enes/gun-05/` (fotoğraf yükle veya gönder; metne çevrilip kontrol edilir). Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
 
 > **Dünden ders:** Gün 2–4'ün cevapları henüz gelmedi, bu yüzden hâlâ Gün 1'in hatalarına dayanıyorum. Bugünkü konu Gün 1'deki şu hatayla ilgili: *Ich habe … Konnektionen **knüpfen*** → *Ich habe … Kontakte **geknüpft***. Perfekt'te ikinci fiil **Infinitiv değil, Partizip II** olur ve cümlenin **sonuna** gider.
 > Ayrıca bugünkü Lesen ve Hören'de *weil, obwohl, deshalb* (Gün 2) çok geçiyor. Cevaplarında fiilin yerine dikkat et.

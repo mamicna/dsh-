@@ -8,7 +8,7 @@
 | 11:00–12:00 | Schreiben | Kostenloser Nahverkehr |
 | 12:00–13:00 | **Cumartesi tekrarı** | Hata defteri + kelimeler + haftalık gramer testi (bölüm 5) |
 
-Cevaplarını fotoğrafla gönder; ben metne çevirip `cevaplar/gun-09/` içine kaydederim. Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
+Cevaplar: Mami → `cevaplar-mami/gun-09/`, Enes → `cevaplar-enes/gun-09/` (fotoğraf yükle veya gönder; metne çevrilip kontrol edilir). Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
 
 > **Dünden ders:** Gün 2–8'in cevapları henüz gelmedi. Bugün Passiv üçlemesinin son günü (Gün 7: Passiv, Gün 8: Modalverb + Passiv, bugün: Passiversatz). Önceki iki günü çalışmadıysan önce `materyaller/gun-08/gorevler.md` dosyasındaki 1.2 ve 1.6 bölümlerine (10 dk) bak.
 > Gün 1'den hâlâ geçerli kural: **zu + Infinitiv** yapısında *zu* mastarın hemen önüne gelir, ayrılabilen fiilde ortaya girer: *ein**zu**sparen, auf**zu**bauen* (Gün 1: *ein besseres Leben auf**zu**bauen*). Bugünkü *sein + zu* yapısında bu kural çok önemli.
@@ -275,7 +275,7 @@ Bu hafta 7 gramer konusu gördük (Gün 3–9). Bu saat, bunları pekiştirmek i
 
 ### 5.1 Hata defteri (15 dk)
 
-1. `hata-defteri.md`'yi aç. Gün 1'den 25 hata var.
+1. Kendi hata defterini aç: `hata-defteri-mami.md` (Gün 1'den 25 hata var) ya da `hata-defteri-enes.md`.
 2. Her satırda **„Doğru“** sütununu kapat ve **„Yanlış“** cümleyi kendin düzeltmeye çalış.
 3. Hâlâ zorlandığın 5 hatayı bir kâğıda yaz. Önümüzdeki hafta her gün bir kez oku.
 

@@ -7,7 +7,7 @@
 | 17:00–18:00 | Hören | DW Top-Thema: çevre/iklim konusunda bir bölüm |
 | 18:00–19:00 | Schreiben | Maßnahmen gegen den Klimawandel |
 
-Cevaplarını fotoğrafla gönder; ben metne çevirip `cevaplar/gun-08/` içine kaydederim. Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
+Cevaplar: Mami → `cevaplar-mami/gun-08/`, Enes → `cevaplar-enes/gun-08/` (fotoğraf yükle veya gönder; metne çevrilip kontrol edilir). Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
 
 > **Dünden ders:** Gün 2–7'nin cevapları henüz gelmedi. Bugünkü konu dünkü Passiv'in devamı. Dünkü konuyu çalışmadıysan önce `materyaller/gun-07/gorevler.md` dosyasındaki 1.2 bölümüne (10 dk) bak.
 > - Gün 1'deki *Ich hoffe **dass*** (virgül yok) ve *Wenn **habe** ich* (fiil sonda değil) hataları burada da tekrar edebilir. Modalverb + Passiv bir Nebensatz'ta olduğunda fiil zinciri sona gider ve **çekimli Modalverb en sondadır**: *…, dass der Wald geschützt werden **muss**.*

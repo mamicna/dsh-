@@ -7,7 +7,7 @@
 | 11:00–12:00 | Hören | DW Top-Thema (bir bölüm) |
 | 12:00–13:00 | Schreiben | Mein Studienwunsch (seviye tespiti) |
 
-Cevaplarını `cevaplar/gun-01/` içine yaz (ya da sohbete yapıştır). Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
+Cevaplar: Mami → `cevaplar-mami/gun-01/`, Enes → `cevaplar-enes/gun-01/` (yaz, fotoğraf yükle ya da sohbete gönder). Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
 
 ---
 

@@ -7,7 +7,7 @@
 | 11:00–12:00 | Hören | DW Top-Thema + not alma tekniği |
 | 12:00–13:00 | Schreiben | Vor- und Nachteile des Alleinwohnens |
 
-Cevaplarını fotoğrafla gönder; ben metne çevirip `cevaplar/gun-02/` içine kaydederim. Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
+Cevaplar: Mami → `cevaplar-mami/gun-02/`, Enes → `cevaplar-enes/gun-02/` (fotoğraf yükle veya gönder; metne çevrilip kontrol edilir). Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
 
 > **Dünden ders:** Schreiben'deki en sık hatan *„Deswegen ich … muss“* idi. Bugünkü gramer konusu tam bunu çözüyor.
 

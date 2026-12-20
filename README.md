@@ -8,8 +8,10 @@
 | --- | --- |
 | `plan/` | 30 günlük plan, saatler, kaynaklar |
 | `materyaller/gun-XX/` | O günün görevleri (`gorevler.md`) ve çözümler (`cozumler.md`, görevi bitirmeden açma) |
-| `cevaplar/gun-XX/` | Senin cevapların ve yazın (kontrol için) |
-| `hata-defteri.md` | Tüm hataların tek yerde; Cumartesi son saat ve Gün 27/30'da tekrar |
+| `cevaplar-mami/gun-XX/` | Mami'nin cevapları ve geri bildirimleri |
+| `cevaplar-enes/gun-XX/` | Enes'in cevapları ve geri bildirimleri (nasıl yükleneceği: `cevaplar-enes/README.md`) |
+| `hata-defteri-mami.md` | Mami'nin hataları; Cumartesi son saat ve Gün 27/30'da tekrar |
+| `hata-defteri-enes.md` | Enes'in hataları |
 | `kelimeler.md` | Bütün günlerin kelimeleri |
 | `redemittel.md` | Schreiben kalıpları |
 
@@ -17,5 +19,5 @@
 
 1. `materyaller/gun-XX/gorevler.md` dosyasını aç.
 2. Dört görevi sırayla yap (her biri 60 dk).
-3. Cevaplarını `cevaplar/gun-XX/` içine yaz (ya da sohbete yapıştır).
-4. Kontrol ve geri bildirim gelince hataları `hata-defteri.md`'ye ekle.
+3. Cevaplarını kendi klasörüne yükle: `cevaplar-mami/gun-XX/` ya da `cevaplar-enes/gun-XX/` (fotoğraf da olur).
+4. Kontrol ve geri bildirim gelince hatalar kendi hata defterine eklenir: `hata-defteri-mami.md` / `hata-defteri-enes.md`.

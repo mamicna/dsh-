@@ -7,7 +7,7 @@
 | 10:30–11:30 | Hören | DW Top-Thema: bir konuşmanın yapısını tanımak |
 | 11:30–12:30 | Schreiben | Sport im Alltag |
 
-Cevaplarını fotoğrafla gönder; ben metne çevirip `cevaplar/gun-04/` içine kaydederim. Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
+Cevaplar: Mami → `cevaplar-mami/gun-04/`, Enes → `cevaplar-enes/gun-04/` (fotoğraf yükle veya gönder; metne çevrilip kontrol edilir). Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
 
 > **Dünden ders:** Gün 2 ve Gün 3'ün cevapları henüz gelmedi, bu yüzden hâlâ Gün 1'in hatalarına dayanıyorum. Bugünkü konu Gün 1'deki şu üç hatanın kaynağı: *nach kurz**e** Zeit* → kurz**er**, *eigen**en** Geld* → eigen**es**, *ein besser Leben* → ein besser**es** Leben.
 > Gün 3'ü yaptıysan önce onu gönder; bugünkü konu Gün 3'teki Kasus tablolarının üzerine kuruluyor.

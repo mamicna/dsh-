@@ -8,7 +8,7 @@
 | 17:30–18:30 | Schreiben | Vier-Tage-Woche |
 | 18:30–18:45 | Sprechen (Pazar) | Sesli konuşma pratiği (bölüm 5) |
 
-Cevaplarını fotoğrafla gönder; ben metne çevirip `cevaplar/gun-10/` içine kaydederim. Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
+Cevaplar: Mami → `cevaplar-mami/gun-10/`, Enes → `cevaplar-enes/gun-10/` (fotoğraf yükle veya gönder; metne çevrilip kontrol edilir). Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
 
 > **Dünden ders:** Gün 2–9'un cevapları henüz gelmedi. Bugünkü konu (Konjunktiv II) önceki konuların üzerine kuruluyor:
 > - **Gün 5 (Präteritum):** Konjunktiv II formları Präteritum'dan türetilir (*war → wäre, hatte → hätte, kam → käme*).

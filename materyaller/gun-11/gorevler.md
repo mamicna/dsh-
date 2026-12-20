@@ -7,7 +7,7 @@
 | 10:30–11:30 | Hören | `02_Titelnummer_2.wma` (gerçek ses kaydı, 16 dk) |
 | 11:30–12:30 | Schreiben | Homeoffice |
 
-Cevaplarını fotoğrafla gönder; ben metne çevirip `cevaplar/gun-11/` içine kaydederim. Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
+Cevaplar: Mami → `cevaplar-mami/gun-11/`, Enes → `cevaplar-enes/gun-11/` (fotoğraf yükle veya gönder; metne çevrilip kontrol edilir). Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
 
 > **Dünden ders:** Gün 2–10'un cevapları henüz gelmedi. Bugünkü konu doğrudan Gün 1'deki iki hatayla ilgili:
 > - *man muss tun **besser Zukunft zu haben*** → *man muss es tun, **um eine bessere Zukunft zu haben***

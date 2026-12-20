@@ -10,7 +10,7 @@
 | 17:30–18:30 | Schreiben | Wohnheim oder WG? |
 | 18:30–18:45 | Sprechen (Pazar) | Sesli konuşma pratiği (bölüm 5) |
 
-Cevaplarını fotoğrafla gönder; ben metne çevirip `cevaplar/gun-03/` içine kaydederim. Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
+Cevaplar: Mami → `cevaplar-mami/gun-03/`, Enes → `cevaplar-enes/gun-03/` (fotoğraf yükle veya gönder; metne çevrilip kontrol edilir). Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
 
 > **Dünden ders (Gün 1 hatalarından):** *nach kurz**e** Zeit*, *neue Freund**en***, *an Dortmund Hochschule*, *eigen**en** Geld*. Bu hataların hepsi **Kasus** ile ilgili. Bugünkü konu bu hataların kökünü çözüyor.
 > Gün 2'nin cevaplarını henüz görmedim. Fırsatın olursa gönder; bir sonraki günün alıştırmalarına eklerim.

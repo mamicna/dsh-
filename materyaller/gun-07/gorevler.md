@@ -7,7 +7,7 @@
 | 17:00–18:00 | Hören | Heidelberg: „Invasionsbiologie“ (T, transkriptli) |
 | 18:00–19:00 | Schreiben | Plastikmüll |
 
-Cevaplarını fotoğrafla gönder; ben metne çevirip `cevaplar/gun-07/` içine kaydederim. Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
+Cevaplar: Mami → `cevaplar-mami/gun-07/`, Enes → `cevaplar-enes/gun-07/` (fotoğraf yükle veya gönder; metne çevrilip kontrol edilir). Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
 
 > **Dünden ders:** Gün 2–6'nın cevapları henüz gelmedi. Bugünkü konu üç konunun üzerine kuruluyor:
 > - **Gün 5'teki Partizip II:** Passiv'in temeli Partizip II'dir (*gerodet, verboten, eingesetzt*). Gün 1'deki *Kontakte knüpfen → geknüpft* hatası burada da tekrar edebilir, dikkat!
