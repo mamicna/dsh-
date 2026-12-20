@@ -84,7 +84,7 @@ Soru: **Wozu? / Mit welchem Ziel? / Warum?** (amaç anlamında)
 | **statt … zu** / **anstatt … zu** | -mak yerine | **Statt** zu lernen, sieht er fern. | Çalışmak yerine televizyon izliyor. |
 | **statt dass** | (farklı özne) | **Statt dass** die Firma investiert, spart sie. | |
 
-Bugünkü Lesen metninde: *Gas-Sensoren, die Gase unterschiedslos messen* … (Z. 53–54); Gün 10'daki VW metninde: *Die Sicherheitskräfte unterstützen die Konzerne, **anstatt** etwas gegen die Rechtsverstöße **zu unternehmen**.* (Gün 7, Palmöl, Z. 34)
+Gün 7'deki Palmöl metninde (Z. 34): *Die Sicherheitskräfte unterstützen die Konzerne oft, **anstatt** etwas gegen die Rechtsverstöße **zu unternehmen**.*
 
 ### 1.4 Zaman: Infinitiv Perfekt
 
