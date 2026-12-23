@@ -1,11 +1,12 @@
-# Gün 6 — Çarşamba, 23 Aralık 2026 (9:00–13:00)
+# Gün 6 — Cumartesi, 26 Aralık 2026 (8:00–13:00)
 
 | Saat | Beceri | Konu |
 | --- | --- | --- |
-| 9:00–10:00 | Grammatik | Relativsätze (ilgi cümleleri) |
-| 10:00–11:00 | Lesen | HTW Berlin: „Nachhaltigkeit für eine wachsende Weltbevölkerung“ |
-| 11:00–12:00 | Hören | DW Top-Thema: ayrıntı soruları ve tablo doldurma |
-| 12:00–13:00 | Schreiben | Soziale Medien |
+| 8:00–9:00 | Grammatik | Relativsätze (ilgi cümleleri) |
+| 9:00–10:00 | Lesen | HTW Berlin: „Nachhaltigkeit für eine wachsende Weltbevölkerung“ |
+| 10:00–11:00 | Hören | DW Top-Thema: ayrıntı soruları ve tablo doldurma |
+| 11:00–12:00 | Schreiben | Soziale Medien |
+| 12:00–13:00 | **Cumartesi tekrarı** | Hata defteri + kelimeler + haftalık gramer testi (bölüm 5) |
 
 Cevaplar: Mami → `cevaplar-mami/gun-06/`, Enes → `cevaplar-enes/gun-06/` (fotoğraf yükle veya gönder; metne çevrilip kontrol edilir). Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
 
@@ -259,3 +260,45 @@ Schreiben Sie einen Text (ca. 250 Wörter) zum Thema **„Soziale Medien: Fluch 
 - [ ] Relativsatz'ta çekimli fiil **en sonda** mı? (Perfekt: *…, die ich benutzt **habe**.*)
 - [ ] *das* (Relativpronomen) ↔ *dass* (bağlaç) karışmadı mı?
 - [ ] 5 paragraf, ~250 kelime (sayfanın altına yaz)
+
+---
+
+## 5. Cumartesi tekrarı (12:00–13:00)
+
+Bu hafta 4 gramer konusu gördük (Gün 3–6). Bu saat, bunları pekiştirmek için.
+
+### 5.1 Hata defteri (15 dk)
+
+1. Kendi hata defterini aç: `hata-defteri-mami.md` (Gün 1'den 25 hata var) ya da `hata-defteri-enes.md`.
+2. Her satırda **„Doğru“** sütununu kapat ve **„Yanlış“** cümleyi kendin düzeltmeye çalış.
+3. Hâlâ zorlandığın 5 hatayı bir kâğıda yaz. Önümüzdeki hafta her gün bir kez oku.
+
+> Şu ana kadar sadece Gün 1'in cevapları kontrol edildi. Gün 2–6'nın cevaplarını gönderirsen hata defteri büyür ve tekrar daha etkili olur. Fotoğrafları istediğin zaman gönderebilirsin, hepsini kontrol ederim.
+
+### 5.2 Kelimeler (15 dk)
+
+1. `kelimeler.md` → Gün 1'deki 27 kelime. **Türkçe sütununu kapat**, Almanca kelimenin anlamını söyle.
+2. Bu hafta her Lesen'de 10 kelime seçmiştin (Gün 3–6, ~40 kelime). Bunları da tekrar et.
+3. Bilmediklerini bana fotoğrafla gönder, `kelimeler.md` tablosuna eklerim.
+
+### 5.3 Haftalık gramer testi (25 dk)
+
+Bu hafta çalıştığın konulardan 8 karışık soru (çözümler `cozumler.md`'de):
+
+**Kasus ve Präpositionen (Gün 3)**
+1. Nach d___ Unterricht gehe ich mit mein___ Freunden in d___ Mensa.
+2. Wegen d___ hoh___ Miete wohnen viele Studierende in ein___ WG.
+
+**Sıfat çekimi (Gün 4)**
+3. Wir brauchen ein___ schnell___ Lösung für d___ groß___ Problem.
+4. Bei schlecht___ Wetter fahren viel___ Menschen mit d___ öffentlich___ Verkehr.
+
+**Perfekt / Präteritum / Plusquamperfekt (Gün 5)**
+5. Nachdem der Werksleiter das Team ___ (gründen), ___ (steigen) die Produktivität.
+6. Die Touristen ___ (Perfekt: kommen) mit dem Flugzeug.
+
+**Relativsätze (Gün 6)**
+7. Das ist die Arbeiterin, ___ Arbeitsplatz jetzt aufgeräumt ist.
+8. Die Experten, mit ___ wir gesprochen haben, sind optimistisch.
+
+**5 dk:** Yanlışlarını say. En çok yanlış yaptığın konuyu bana yaz; önümüzdeki hafta o konuya ek alıştırma eklerim.

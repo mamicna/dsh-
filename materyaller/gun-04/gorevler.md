@@ -1,11 +1,11 @@
-# Gün 4 — Pazartesi, 21 Aralık 2026 (8:30–12:30)
+# Gün 4 — Perşembe, 24 Aralık 2026 (15:00–19:00)
 
 | Saat | Beceri | Konu |
 | --- | --- | --- |
-| 8:30–9:30 | Grammatik | Adjektivdeklination (sıfat çekimi) |
-| 9:30–10:30 | Lesen | FH Aachen DSH Modelltest 10: „Der Marathonlauf“ |
-| 10:30–11:30 | Hören | DW Top-Thema: bir konuşmanın yapısını tanımak |
-| 11:30–12:30 | Schreiben | Sport im Alltag |
+| 15:00–16:00 | Grammatik | Adjektivdeklination (sıfat çekimi) |
+| 16:00–17:00 | Lesen | FH Aachen DSH Modelltest 10: „Der Marathonlauf“ |
+| 17:00–18:00 | Hören | DW Top-Thema: bir konuşmanın yapısını tanımak |
+| 18:00–19:00 | Schreiben | Sport im Alltag |
 
 Cevaplar: Mami → `cevaplar-mami/gun-04/`, Enes → `cevaplar-enes/gun-04/` (fotoğraf yükle veya gönder; metne çevrilip kontrol edilir). Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
 

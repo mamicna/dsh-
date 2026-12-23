@@ -106,18 +106,3 @@
 ## Schreiben
 
 Yazına göre bireysel kontrol yapılacak.
-
-## 5.3 Haftalık gramer testi
-
-1. ein**e** schnell**e** Lösung für d**as** groß**e** Problem (f Akk.; n Akk.)
-2. Bei schlecht**em** Wetter fahren viel**e** Menschen mit d**em** öffentlich**en** Verkehr.
-3. Nachdem der Werksleiter das Team **gegründet hatte**, **stieg** die Produktivität.
-4. Die Touristen **sind** mit dem Flugzeug **gekommen**.
-5. **deren** (f Gen.: *ihr Arbeitsplatz*)
-6. **denen** (Pl. Dat.)
-7. In Kassel **werden** viele Autos **produziert**.
-8. Die Fabrik **ist umgestaltet worden**.
-9. Die Kosten **müssen gesenkt werden**.
-10. …, dass das Problem **gelöst werden kann**.
-11. Die Produktion **lässt sich verbessern**.
-12. Die Teile **sind** pünktlich **zu liefern**.

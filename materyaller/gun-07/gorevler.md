@@ -1,11 +1,12 @@
-# Gün 7 — Perşembe, 24 Aralık 2026 (15:00–19:00)
+# Gün 7 — Pazar, 27 Aralık 2026 (14:30–18:45)
 
 | Saat | Beceri | Konu |
 | --- | --- | --- |
-| 15:00–16:00 | Grammatik | Vorgangspassiv ve Zustandspassiv |
-| 16:00–17:00 | Lesen | Halle: „Abholzung und Vertreibung – ein lohnendes Geschäft“ (Palmöl) |
-| 17:00–18:00 | Hören | Heidelberg: „Invasionsbiologie“ (T, transkriptli) |
-| 18:00–19:00 | Schreiben | Plastikmüll |
+| 14:30–15:30 | Grammatik | Vorgangspassiv ve Zustandspassiv |
+| 15:30–16:30 | Lesen | Halle: „Abholzung und Vertreibung – ein lohnendes Geschäft“ (Palmöl) |
+| 16:30–17:30 | Hören | Heidelberg: „Invasionsbiologie“ (T, transkriptli) |
+| 17:30–18:30 | Schreiben | Plastikmüll |
+| 18:30–18:45 | Sprechen (Pazar) | Sesli konuşma pratiği (bölüm 5) |
 
 Cevaplar: Mami → `cevaplar-mami/gun-07/`, Enes → `cevaplar-enes/gun-07/` (fotoğraf yükle veya gönder; metne çevrilip kontrol edilir). Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
 
@@ -287,3 +288,19 @@ Schreiben Sie einen Text (ca. 250 Wörter) zum Thema **„Plastikmüll – ein g
 - [ ] Fail kişiyse **von** + D, araç/sebepse **durch** + A mı?
 - [ ] Nebensatz'ta çekimli fiil en sonda mı?
 - [ ] 5 paragraf, ~250 kelime (sayfanın altına yaz)
+
+---
+
+## 5. Sprechen (15 dk, Pazar): Sesli konuşma pratiği
+
+Bugün konuşurken **Passiv** kullanmayı deniyoruz.
+
+1. **Hazırlık (3 dk):** Az önce yazdığın metne **bakmadan** şu üç soru için 2–3 anahtar kelime not al:
+   - *Was wird in Ihrem Land gegen Plastikmüll getan?*
+   - *Was machen Sie persönlich, um weniger Plastik zu verbrauchen?*
+   - *Sollte Plastikverpackung verboten werden? Warum (nicht)?*
+2. **Kayıt (2–3 dk):** Telefonuna kaydet. En az 3 **Passiv** cümlesi kur (*Plastik wird recycelt*, *Tüten werden verboten*, *es wird zu wenig getan*).
+3. **Dinleme (5 dk):** Kaydı dinle. 3 hata bul (*werden* doğru çekimlenmiş mi, Partizip II sonda mı, Nebensatz'ta fiil sonda mı).
+4. **Tekrar (3 dk):** 3 hatayı düzelterek tekrar konuş.
+
+**Gönder (isteğe bağlı):** Fark ettiğin 3 hata.

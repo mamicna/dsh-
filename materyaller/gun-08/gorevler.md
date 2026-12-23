@@ -1,11 +1,11 @@
-# Gün 8 — Cuma, 25 Aralık 2026 (15:00–19:00)
+# Gün 8 — Pazartesi, 28 Aralık 2026 (8:30–12:30)
 
 | Saat | Beceri | Konu |
 | --- | --- | --- |
-| 15:00–16:00 | Grammatik | Passiv mit Modalverben |
-| 16:00–17:00 | Lesen | FH Aachen Modelltest 4: „El Dorado oder Terra Preta“ |
-| 17:00–18:00 | Hören | DW Top-Thema: çevre/iklim konusunda bir bölüm |
-| 18:00–19:00 | Schreiben | Maßnahmen gegen den Klimawandel |
+| 8:30–9:30 | Grammatik | Passiv mit Modalverben |
+| 9:30–10:30 | Lesen | FH Aachen Modelltest 4: „El Dorado oder Terra Preta“ |
+| 10:30–11:30 | Hören | DW Top-Thema: çevre/iklim konusunda bir bölüm |
+| 11:30–12:30 | Schreiben | Maßnahmen gegen den Klimawandel |
 
 Cevaplar: Mami → `cevaplar-mami/gun-08/`, Enes → `cevaplar-enes/gun-08/` (fotoğraf yükle veya gönder; metne çevrilip kontrol edilir). Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
 

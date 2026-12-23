@@ -1,14 +1,13 @@
-# Gün 3 — Pazar, 20 Aralık 2026 (14:30–18:45)
+# Gün 3 — Çarşamba, 23 Aralık 2026 (9:00–13:00)
 
-> Gün 3–11 o tarihlerde yapılamadığı için plan 20.12.2026'dan itibaren buradan yeniden başlıyor. Bugün Pazar: son 15 dakika sesli konuşma pratiği (bölüm 5).
+> Plan 23.12.2026'dan itibaren Gün 3'ten yeniden başlıyor.
 
 | Saat | Beceri | Konu |
 | --- | --- | --- |
-| 14:30–15:30 | Grammatik | Kasus ve Präpositionen |
-| 15:30–16:30 | Lesen | TU Braunschweig DSH 7-2005: „Telefonieren übers Internet“ |
-| 16:30–17:30 | Hören | DW Top-Thema: sayılar ve rakamlar |
-| 17:30–18:30 | Schreiben | Wohnheim oder WG? |
-| 18:30–18:45 | Sprechen (Pazar) | Sesli konuşma pratiği (bölüm 5) |
+| 9:00–10:00 | Grammatik | Kasus ve Präpositionen |
+| 10:00–11:00 | Lesen | TU Braunschweig DSH 7-2005: „Telefonieren übers Internet“ |
+| 11:00–12:00 | Hören | DW Top-Thema: sayılar ve rakamlar |
+| 12:00–13:00 | Schreiben | Wohnheim oder WG? |
 
 Cevaplar: Mami → `cevaplar-mami/gun-03/`, Enes → `cevaplar-enes/gun-03/` (fotoğraf yükle veya gönder; metne çevrilip kontrol edilir). Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
 
@@ -313,7 +312,9 @@ Schreiben Sie einen Text (ca. 250 Wörter) zum Thema **„Wohnheim oder WG?“**
 
 ---
 
-## 5. Sprechen (15 dk, Pazar): Sesli konuşma pratiği
+## 5. Sprechen (15 dk, isteğe bağlı): Sesli konuşma pratiği
+
+> Plan yeniden düzenlendiği için bugün Pazar değil; bu bölüm isteğe bağlı. Vaktin kalırsa yap.
 
 DSH'nin sözlü bölümünde (mündliche Prüfung) bir konu hakkında birkaç dakika konuşman beklenir. Bugün bunun ilk denemesini yapıyoruz.
 

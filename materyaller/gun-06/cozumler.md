@@ -81,3 +81,14 @@
 ## Hören / Schreiben
 
 Bölüme ve yazına göre bireysel kontrol yapılacak.
+
+## 5.3 Haftalık gramer testi
+
+1. Nach d**em** Unterricht gehe ich mit mein**en** Freunden in d**ie** Mensa. (*nach* + D; *mit* + D Pl.; *in* + A: yön)
+2. Wegen d**er** hoh**en** Miete wohnen viele Studierende in ein**er** WG. (*wegen* + G; *in* + D: yer)
+3. ein**e** schnell**e** Lösung für d**as** groß**e** Problem (f Akk.; n Akk.)
+4. Bei schlecht**em** Wetter fahren viel**e** Menschen mit d**em** öffentlich**en** Verkehr.
+5. Nachdem der Werksleiter das Team **gegründet hatte**, **stieg** die Produktivität.
+6. Die Touristen **sind** mit dem Flugzeug **gekommen**.
+7. **deren** (f Gen.: *ihr Arbeitsplatz*)
+8. **denen** (Pl. Dat.)

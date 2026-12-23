@@ -1,11 +1,11 @@
-# Gün 11 — Pazartesi, 28 Aralık 2026 (8:30–12:30)
+# Gün 11 — Perşembe, 31 Aralık 2026 (15:00–19:00)
 
 | Saat | Beceri | Konu |
 | --- | --- | --- |
-| 8:30–9:30 | Grammatik | Infinitivsätze, um … zu / damit (ve ohne … zu, statt … zu) |
-| 9:30–10:30 | Lesen | Mainz (ISSK): „Auf der Suche nach der elektronischen Nase“ |
-| 10:30–11:30 | Hören | `02_Titelnummer_2.wma` (gerçek ses kaydı, 16 dk) |
-| 11:30–12:30 | Schreiben | Homeoffice |
+| 15:00–16:00 | Grammatik | Infinitivsätze, um … zu / damit (ve ohne … zu, statt … zu) |
+| 16:00–17:00 | Lesen | Mainz (ISSK): „Auf der Suche nach der elektronischen Nase“ |
+| 17:00–18:00 | Hören | `02_Titelnummer_2.wma` (gerçek ses kaydı, 16 dk) |
+| 18:00–19:00 | Schreiben | Homeoffice |
 
 Cevaplar: Mami → `cevaplar-mami/gun-11/`, Enes → `cevaplar-enes/gun-11/` (fotoğraf yükle veya gönder; metne çevrilip kontrol edilir). Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
 
@@ -13,7 +13,7 @@ Cevaplar: Mami → `cevaplar-mami/gun-11/`, Enes → `cevaplar-enes/gun-11/` (fo
 > - *man muss tun **besser Zukunft zu haben*** → *man muss es tun, **um eine bessere Zukunft zu haben***
 > - *ein besser Leben **zu bauen*** → *sich ein besseres Leben **aufzubauen***
 > Amaç bildirirken **um … zu** kullanılır, **virgül** konur ve **zu + mastar en sona** gider; ayrılabilen fiilde *zu* ortaya girer (*auf**zu**bauen*). Dünkü Gün 10 Lesen'inde de amaç soruları (*Wozu?*) vardı.
-> Yarın (Salı) **ilk deneme sınavı** var. Bu akşam erken yat!
+> Yarın (Cuma) **ilk deneme sınavı** var. Bu akşam erken yat!
 
 ---
 

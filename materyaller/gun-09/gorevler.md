@@ -1,12 +1,11 @@
-# Gün 9 — Cumartesi, 26 Aralık 2026 (8:00–13:00)
+# Gün 9 — Salı, 29 Aralık 2026 (9:00–13:00)
 
 | Saat | Beceri | Konu |
 | --- | --- | --- |
-| 8:00–9:00 | Grammatik | Passiversatz (Passiv'in alternatifleri) |
-| 9:00–10:00 | Lesen | TU Braunschweig DSH 3-2008: „Containerschifffahrt“ |
-| 10:00–11:00 | Hören | HKA Karlsruhe: „Kann ein Flug ins All ungesund sein?“ (T, resmi çözümlü) |
-| 11:00–12:00 | Schreiben | Kostenloser Nahverkehr |
-| 12:00–13:00 | **Cumartesi tekrarı** | Hata defteri + kelimeler + haftalık gramer testi (bölüm 5) |
+| 9:00–10:00 | Grammatik | Passiversatz (Passiv'in alternatifleri) |
+| 10:00–11:00 | Lesen | TU Braunschweig DSH 3-2008: „Containerschifffahrt“ |
+| 11:00–12:00 | Hören | HKA Karlsruhe: „Kann ein Flug ins All ungesund sein?“ (T, resmi çözümlü) |
+| 12:00–13:00 | Schreiben | Kostenloser Nahverkehr |
 
 Cevaplar: Mami → `cevaplar-mami/gun-09/`, Enes → `cevaplar-enes/gun-09/` (fotoğraf yükle veya gönder; metne çevrilip kontrol edilir). Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
 
@@ -266,53 +265,3 @@ Schreiben Sie einen Text (ca. 250 Wörter) zum Thema **„Sollte der öffentlich
 - [ ] -bar sıfatı ismin önünde doğru çekimlenmiş mi? (*ein bezahlbar**es** Ticket*)
 - [ ] Nebensatz'ta çekimli fiil sonda mı? (*…, weil sich Staus vermeiden **lassen**.*)
 - [ ] 5 paragraf, ~250 kelime (sayfanın altına yaz)
-
----
-
-## 5. Cumartesi tekrarı (12:00–13:00)
-
-Bu hafta 7 gramer konusu gördük (Gün 3–9). Bu saat, bunları pekiştirmek için.
-
-### 5.1 Hata defteri (15 dk)
-
-1. Kendi hata defterini aç: `hata-defteri-mami.md` (Gün 1'den 25 hata var) ya da `hata-defteri-enes.md`.
-2. Her satırda **„Doğru“** sütununu kapat ve **„Yanlış“** cümleyi kendin düzeltmeye çalış.
-3. Hâlâ zorlandığın 5 hatayı bir kâğıda yaz. Önümüzdeki hafta her gün bir kez oku.
-
-> Şu ana kadar sadece Gün 1'in cevapları kontrol edildi. Gün 2–9'un cevaplarını gönderirsen hata defteri büyür ve tekrar daha etkili olur. Fotoğrafları istediğin zaman gönderebilirsin, hepsini kontrol ederim.
-
-### 5.2 Kelimeler (15 dk)
-
-1. `kelimeler.md` → Gün 1'deki 27 kelime. **Türkçe sütununu kapat**, Almanca kelimenin anlamını söyle.
-2. Bu hafta her Lesen'de 10 kelime seçmiştin (Gün 3–9, ~70 kelime). Bunları da tekrar et.
-3. Bilmediklerini bana fotoğrafla gönder, `kelimeler.md` tablosuna eklerim.
-
-### 5.3 Haftalık gramer testi (25 dk)
-
-Bu hafta çalıştığın konulardan 12 karışık soru (çözümler `cozumler.md`'de):
-
-**Sıfat çekimi (Gün 4)**
-1. Wir brauchen ein___ schnell___ Lösung für d___ groß___ Problem.
-2. Bei schlecht___ Wetter fahren viel___ Menschen mit d___ öffentlich___ Verkehr.
-
-**Perfekt / Präteritum / Plusquamperfekt (Gün 5)**
-3. Nachdem der Werksleiter das Team ___ (gründen), ___ (steigen) die Produktivität.
-4. Die Touristen ___ (Perfekt: kommen) mit dem Flugzeug.
-
-**Relativsätze (Gün 6)**
-5. Das ist die Arbeiterin, ___ Arbeitsplatz jetzt aufgeräumt ist.
-6. Die Experten, mit ___ wir gesprochen haben, sind optimistisch.
-
-**Passiv (Gün 7)**
-7. Man produziert viele Autos in Kassel. → Passiv: ___
-8. Man hat die Fabrik umgestaltet. → Perfekt Passiv: ___
-
-**Passiv mit Modalverben (Gün 8)**
-9. Man muss die Kosten senken. → ___
-10. …, dass man das Problem lösen kann. → …, dass das Problem ___
-
-**Passiversatz (Gün 9)**
-11. Die Produktion kann verbessert werden. → (sich lassen) ___
-12. Die Teile müssen pünktlich geliefert werden. → (sein + zu) ___
-
-**5 dk:** Yanlışlarını say. En çok yanlış yaptığın konuyu bana yaz; önümüzdeki hafta o konuya ek alıştırma eklerim.

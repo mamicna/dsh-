@@ -1,12 +1,11 @@
-# Gün 10 — Pazar, 27 Aralık 2026 (14:30–18:45)
+# Gün 10 — Çarşamba, 30 Aralık 2026 (9:00–13:00)
 
 | Saat | Beceri | Konu |
 | --- | --- | --- |
-| 14:30–15:30 | Grammatik | Konjunktiv II |
-| 15:30–16:30 | Lesen | TU Braunschweig DSH 01-2008: „Produktivität bei VW“ |
-| 16:30–17:30 | Hören | FH Aachen MT 4: „Wirtschaftskrise und Innovation“ (T) |
-| 17:30–18:30 | Schreiben | Vier-Tage-Woche |
-| 18:30–18:45 | Sprechen (Pazar) | Sesli konuşma pratiği (bölüm 5) |
+| 9:00–10:00 | Grammatik | Konjunktiv II |
+| 10:00–11:00 | Lesen | TU Braunschweig DSH 01-2008: „Produktivität bei VW“ |
+| 11:00–12:00 | Hören | FH Aachen MT 4: „Wirtschaftskrise und Innovation“ (T) |
+| 12:00–13:00 | Schreiben | Vier-Tage-Woche |
 
 Cevaplar: Mami → `cevaplar-mami/gun-10/`, Enes → `cevaplar-enes/gun-10/` (fotoğraf yükle veya gönder; metne çevrilip kontrol edilir). Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
 
@@ -276,7 +275,9 @@ Schreiben Sie einen Text (ca. 250 Wörter) zum Thema **„Sollte die Vier-Tage-W
 
 ---
 
-## 5. Sprechen (15 dk, Pazar): Sesli konuşma pratiği
+## 5. Sprechen (15 dk, isteğe bağlı): Sesli konuşma pratiği
+
+> Plan yeniden düzenlendiği için bugün Pazar değil; bu bölüm isteğe bağlı. Vaktin kalırsa yap.
 
 Bugün sözlü sınavda sık gelen bir soru tipini deniyoruz: **„Was wäre, wenn …?“** Konjunktiv II'yi konuşurken kullanmak.
 
