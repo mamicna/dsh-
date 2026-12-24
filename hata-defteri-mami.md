@@ -28,3 +28,7 @@ Her kontrolden sonra yanlışları buraya ekle. Cumartesi son saat, Gün 27 ve G
 | 1 | Schreiben | man muss tun besser Zukunft zu haben | man muss es tun, um eine bessere Zukunft zu haben | Amaç → um … zu |
 | 1 | Schreiben | ein besser Leben zu bauen | sich ein besseres Leben aufzubauen | Sıfat çekimi (-es); sich etw. aufbauen |
 | 1 | Schreiben | Maschinenbau, weil ich mich für Bauen interessiere | … für Technik und Maschinen … | İçerik: gerekçe bölümle uyuşmalı (Bauen → Bauingenieurwesen) |
+| 3 | Grammatik | Wir haben eine Kühlschrank gekauft. / Ohne ein Job … | … einen Kühlschrank … / Ohne einen Job … | Akkusativ maskulin: ein → einen |
+| 3 | Grammatik | Das Zimmer gehört meinen Mitbewohner. | … meinem Mitbewohner. | Dativ mask./neutr. = -m; -n = Akk. mask. |
+| 3 | Grammatik | Ich gebe den Professor der Hausarbeit. | Ich gebe dem Professor die Hausarbeit. | geben/zeigen: kişi (Wem?) Dativ, şey (Was?) Akkusativ |
+| 3 | Grammatik | Der Vermieter zeigt die Studierenden der Wohnung. | … zeigt den Studierenden die Wohnung. | Dativ Plural = den; şey = Akkusativ |
