@@ -9,7 +9,8 @@
 
 Cevaplar: Mami → `cevaplar-mami/gun-05/`, Enes → `cevaplar-enes/gun-05/` (fotoğraf yükle veya gönder; metne çevrilip kontrol edilir). Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
 
-> **Dünden ders:** Gün 2–4'ün cevapları henüz gelmedi, bu yüzden hâlâ Gün 1'in hatalarına dayanıyorum. Bugünkü konu Gün 1'deki şu hatayla ilgili: *Ich habe … Konnektionen **knüpfen*** → *Ich habe … Kontakte **geknüpft***. Perfekt'te ikinci fiil **Infinitiv değil, Partizip II** olur ve cümlenin **sonuna** gider.
+> **Dünden ders (Gün 3 Grammatik, 15/20):** İki kural hâlâ oturmadı: **Akkusativ maskulin *ein → einen*** (*einen Kühlschrank, ohne einen Job*) ve **Dativ maskulin/neutral = -m** (*gehört meinem Mitbewohner, gebe dem Professor die Hausarbeit*). Bugünkü Lesen'de bunlara özellikle dikkat et.
+> Bugünkü konu Gün 1'deki şu hatayla ilgili: *Ich habe … Konnektionen **knüpfen*** → *Ich habe … Kontakte **geknüpft***. Perfekt'te ikinci fiil **Infinitiv değil, Partizip II** olur ve cümlenin **sonuna** gider.
 > Ayrıca bugünkü Lesen ve Hören'de *weil, obwohl, deshalb* (Gün 2) çok geçiyor. Cevaplarında fiilin yerine dikkat et.
 
 ---
