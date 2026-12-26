@@ -10,7 +10,7 @@
 
 Cevaplar: Mami → `cevaplar-mami/gun-06/`, Enes → `cevaplar-enes/gun-06/` (fotoğraf yükle veya gönder; metne çevrilip kontrol edilir). Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
 
-> **Dünden ders:** Gün 2–5'in cevapları henüz gelmedi. Bugünkü konu Gün 1'deki iki hatayla ilgili:
+> **Dünden ders (Gün 3 Grammatik, 15/20):** Relativpronomen de Kasus'a göre çekimlenir. Gün 3'te zorlandığın **Dativ** burada da çıkacak: *der Mann, **dem** ich helfe* (helfen + D), *die Leute, **denen** ich das zeige* (Dativ Plural). Ayrıca Gün 1'den iki hata:
 > - **Virgül:** Relativsatz bir Nebensatz'tır, bu yüzden önüne (ve bitiyorsa arkasına) **virgül** gelir. Gün 1'de virgülü 5 kez unutmuştun (*Ich hoffe dass …*).
 > - **Fiil sonda:** *Wenn habe ich Zeit* hatasındaki kural burada da geçerli: Relativsatz'ta çekimli fiil **en sona** gider.
 > Gün 4'teki sıfat çekimi ve Gün 5'teki Perfekt'i de bugünkü alıştırmalarda tekrar ediyoruz.
@@ -269,11 +269,11 @@ Bu hafta 4 gramer konusu gördük (Gün 3–6). Bu saat, bunları pekiştirmek i
 
 ### 5.1 Hata defteri (15 dk)
 
-1. Kendi hata defterini aç: `hata-defteri-mami.md` (Gün 1'den 25 hata var) ya da `hata-defteri-enes.md`.
+1. Kendi hata defterini aç: `hata-defteri-mami.md` (Gün 1 ve Gün 3'ün hataları) ya da `hata-defteri-enes.md`.
 2. Her satırda **„Doğru“** sütununu kapat ve **„Yanlış“** cümleyi kendin düzeltmeye çalış.
 3. Hâlâ zorlandığın 5 hatayı bir kâğıda yaz. Önümüzdeki hafta her gün bir kez oku.
 
-> Şu ana kadar sadece Gün 1'in cevapları kontrol edildi. Gün 2–6'nın cevaplarını gönderirsen hata defteri büyür ve tekrar daha etkili olur. Fotoğrafları istediğin zaman gönderebilirsin, hepsini kontrol ederim.
+> Şu ana kadar Gün 1'in tamamı ve Gün 3'ün Grammatik bölümü kontrol edildi. Diğer cevaplarını gönderirsen hata defteri büyür ve tekrar daha etkili olur. Fotoğrafları istediğin zaman gönderebilirsin, hepsini kontrol ederim.
 
 ### 5.2 Kelimeler (15 dk)
 
