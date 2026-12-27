@@ -10,7 +10,7 @@
 
 Cevaplar: Mami → `cevaplar-mami/gun-07/`, Enes → `cevaplar-enes/gun-07/` (fotoğraf yükle veya gönder; metne çevrilip kontrol edilir). Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
 
-> **Dünden ders:** Gün 2–6'nın cevapları henüz gelmedi. Bugünkü konu üç konunun üzerine kuruluyor:
+> **Dünden ders:** Gün 3 Grammatik'te Dativ ve Akkusativ'de zorlanmıştın. Passiv'de de *von* + **Dativ** gelir: *von **dem** (vom) Staat*, *von **einem** Unternehmen* (-m!). Bugünkü konu üç konunun üzerine kuruluyor:
 > - **Gün 5'teki Partizip II:** Passiv'in temeli Partizip II'dir (*gerodet, verboten, eingesetzt*). Gün 1'deki *Kontakte knüpfen → geknüpft* hatası burada da tekrar edebilir, dikkat!
 > - **Gün 1 ve 6'daki „fiil sonda“ kuralı:** Passiv'de *werden* çekimlenir ve 2. sıraya gelir, Partizip II sona gider. Nebensatz'ta *werden* en sona gider: *…, weil der Wald gerodet **wird**.*
 > - **Gün 3'teki edatlar:** *von* + Dativ, *durch* + Akkusativ.
