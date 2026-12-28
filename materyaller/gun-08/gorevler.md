@@ -9,7 +9,7 @@
 
 Cevaplar: Mami → `cevaplar-mami/gun-08/`, Enes → `cevaplar-enes/gun-08/` (fotoğraf yükle veya gönder; metne çevrilip kontrol edilir). Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
 
-> **Dünden ders:** Gün 2–7'nin cevapları henüz gelmedi. Bugünkü konu dünkü Passiv'in devamı. Dünkü konuyu çalışmadıysan önce `materyaller/gun-07/gorevler.md` dosyasındaki 1.2 bölümüne (10 dk) bak.
+> **Dünden ders:** Gün 3 Grammatik'teki iki kuralı unutma: maskulin Akkusativ *ein → **einen***, maskulin/neutral Dativ **-m** (*mit **einem** Plan, von **dem** Staat*). Bugünkü konu dünkü Passiv'in devamı. Dünkü konuyu çalışmadıysan önce `materyaller/gun-07/gorevler.md` dosyasındaki 1.2 bölümüne (10 dk) bak.
 > - Gün 1'deki *Ich hoffe **dass*** (virgül yok) ve *Wenn **habe** ich* (fiil sonda değil) hataları burada da tekrar edebilir. Modalverb + Passiv bir Nebensatz'ta olduğunda fiil zinciri sona gider ve **çekimli Modalverb en sondadır**: *…, dass der Wald geschützt werden **muss**.*
 
 ---
