@@ -9,7 +9,7 @@
 
 Cevaplar: Mami → `cevaplar-mami/gun-10/`, Enes → `cevaplar-enes/gun-10/` (fotoğraf yükle veya gönder; metne çevrilip kontrol edilir). Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
 
-> **Dünden ders:** Gün 2–9'un cevapları henüz gelmedi. Bugünkü konu (Konjunktiv II) önceki konuların üzerine kuruluyor:
+> **Dünden ders:** Gün 3 Grammatik'teki iki kural (*ein → **einen***, Dativ **-m**) hâlâ geçerli; *wenn*-cümlelerinde de dikkat: *Wenn ich **einen** Job hätte, …*, *Wenn ich **meinem** Freund helfen könnte, …*. Bugünkü konu (Konjunktiv II) önceki konuların üzerine kuruluyor:
 > - **Gün 5 (Präteritum):** Konjunktiv II formları Präteritum'dan türetilir (*war → wäre, hatte → hätte, kam → käme*).
 > - **Gün 1 ve 6 („fiil sonda“):** *wenn* cümlesinde çekimli fiil en sonda: *Wenn ich mehr Zeit **hätte**, …* (Gün 1'deki *Wenn **habe** ich Zeit* hatasının Konjunktiv versiyonu!)
 > - **Gün 8 (Modalverb + Passiv):** Metinlerde *hätte … werden können* gibi uzun zincirlerle karşılaşacaksın.
