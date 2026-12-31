@@ -9,7 +9,7 @@
 
 Cevaplar: Mami → `cevaplar-mami/gun-11/`, Enes → `cevaplar-enes/gun-11/` (fotoğraf yükle veya gönder; metne çevrilip kontrol edilir). Çözümler `cozumler.md` dosyasında; görevi bitirmeden açma.
 
-> **Dünden ders:** Gün 2–10'un cevapları henüz gelmedi. Bugünkü konu doğrudan Gün 1'deki iki hatayla ilgili:
+> **Dünden ders:** Gün 3 Grammatik'teki iki kural (*ein → **einen***, Dativ **-m**) *um … zu* cümlelerinde de geçerli: *um **einen** Job zu finden*, *um **meinem** Freund zu helfen*. Bugünkü konu doğrudan Gün 1'deki iki hatayla ilgili:
 > - *man muss tun **besser Zukunft zu haben*** → *man muss es tun, **um eine bessere Zukunft zu haben***
 > - *ein besser Leben **zu bauen*** → *sich ein besseres Leben **aufzubauen***
 > Amaç bildirirken **um … zu** kullanılır, **virgül** konur ve **zu + mastar en sona** gider; ayrılabilen fiilde *zu* ortaya girer (*auf**zu**bauen*). Dünkü Gün 10 Lesen'inde de amaç soruları (*Wozu?*) vardı.
@@ -210,7 +210,7 @@ Elimizde konusu uyabilecek bir soru kağıdı var: `kaynaklar/dshsinav/TU-Brauns
 5. **Kendi soruların (10 dk):** Bir DSH sınavını hazırlayan kişi olarak bu konuşmadan **5 soru** yaz ve cevaplarını yaz.
 6. **Gönder:** konu, Gliederung, özet, 5 soru ve cevapları.
 
-**Ses tablette nasıl açılır?** *.wma* bazı Android oynatıcılarda açılmayabilir. **VLC** uygulaması sorunsuz açar. Dosyayı GitHub'dan indir veya tablette klonladığın `dsh-` klasöründen aç.
+**Ses nasıl açılır?** Kolaylık olsun diye kaydı **mp3**'e çevirdim: `materyaller/gun-11/hoeren-02_Titelnummer_2.mp3` (her telefonda açılır). Orijinal *.wma* bazı Android oynatıcılarda açılmayabilir. **VLC** uygulaması sorunsuz açar. Dosyayı GitHub'dan indir veya tablette klonladığın `dsh-` klasöründen aç.
 
 ---
 
