@@ -44,17 +44,17 @@ Kısaltmalar: **BS** TU Braunschweig (`TU-Braunschweig_…` dosyaları; derleme 
 | 12 | Cu 8.1 | Genitiv ve Genitivpräpositionen | **Deneme:** Die neue Arbeitswelt (LV + WiStr) | **Deneme:** Wie wirkt ein Lächeln (S) | Grafik: Redemittel |
 | 13 | Ct 9.1 | n-Deklination, Verben mit Präpositionen | LMU München LV | Mainz: EU-Binnenmarkt (T, çözümlü) | Studiengebühren |
 | 14 | Pz 10.1 | Nominalisierung | BS 1-2006: Unternehmen Forschung | LMU München: Stauforschung (T) | Grafik: Studierendenzahlen |
-| 15 | Pt 11.1 | Verbalisierung | BS 3-2007: Pionier der Energiebranche | 🔜 | KI im Studium |
-| 16 | Sa 12.1 | Nominal ↔ verbal: kausal, konzessiv | Kaiserslautern: Drohnen in der Energiebranche | 🔜 | Erneuerbare Energien |
-| 17 | Ça 13.1 | Nominal ↔ verbal: temporal, modal, final | BS 9-2006: Autotransportschiff / Ballastwasser | 🔜 | Vegetarische Mensa |
-| 18 | Pe 14.1 | Partizip I ve II als Adjektiv | HKA: Dunkle Infrastruktur | 🔜 | Ehrenamt |
-| 19 | Cu 15.1 | Erweiterte Partizipialattribute | BS 9-2007: Der achte Ozean | 🔜 | **FH Aachen MT 10, s. 13:** Mehrgenerationenwohnen |
-| 20 | Ct 16.1 | Partizipialattribut ↔ Relativsatz | BS 07-2006 WiStr + BS derlemesinden kalan bir sınav | 🔜 | Fachkräftemangel |
-| 21 | Pz 17.1 | Konjunktiv I, indirekte Rede | BS derlemesinden kalan bir sınav | 🔜 | Fake News |
-| 22 | Pt 18.1 | Subjektive Modalverben | FH Aachen DSH 5 (taranmış) | 🔜 | Stress im Studium |
-| 23 | Sa 19.1 | Nomen-Verb-Verbindungen | FH Aachen DSH 5 (taranmış) | 🔜 | **Heidelberg TP:** Bargeld abschaffen? |
-| 24 | Ça 20.1 | Pronominaladverbien, Verweiswörter | Göttingen (online) LV | 🔜 | Mehrsprachigkeit |
-| 25 | Pe 21.1 | Zweiteilige Konnektoren, je … desto | Göttingen (online) LV | 🔜 | Grafik: Stadt und Land |
+| 15 | Pt 11.1 | Verbalisierung | BS 3-2007: Pionier der Energiebranche | HU Berlin: Kulturgeschichte des Trinkgeldes (T, çözümlü) | KI im Studium |
+| 16 | Sa 12.1 | Nominal ↔ verbal: kausal, konzessiv | Kaiserslautern: Drohnen in der Energiebranche | Potsdam: Apple und Steve Jobs (T, çözümlü) | Erneuerbare Energien |
+| 17 | Ça 13.1 | Nominal ↔ verbal: temporal, modal, final | BS 9-2006: Autotransportschiff / Ballastwasser | Fulda: Agiles Arbeiten (T, çözümlü) | Vegetarische Mensa |
+| 18 | Pe 14.1 | Partizip I ve II als Adjektiv | HKA: Dunkle Infrastruktur | Oldenburg: Sinneswahrnehmung im Alter (T, çözümlü) | Ehrenamt |
+| 19 | Cu 15.1 | Erweiterte Partizipialattribute | BS 9-2007: Der achte Ozean | KU Eichstätt: Arbeit (T, çözümlü) | **FH Aachen MT 10, s. 13:** Mehrgenerationenwohnen |
+| 20 | Ct 16.1 | Partizipialattribut ↔ Relativsatz | BS 07-2006 WiStr + BS derlemesinden kalan bir sınav | Kassel: Fachkräftemangel (T, çözümlü) | Fachkräftemangel |
+| 21 | Pz 17.1 | Konjunktiv I, indirekte Rede | BS derlemesinden kalan bir sınav | Bonn: Familie (çözümlü; 🔊 ses bekleniyor) | Fake News |
+| 22 | Pt 18.1 | Subjektive Modalverben | FH Aachen DSH 5 (taranmış) | FU Berlin: Der Phono sapiens (çözümlü; 🔊 ses bekleniyor) | Stress im Studium |
+| 23 | Sa 19.1 | Nomen-Verb-Verbindungen | FH Aachen DSH 5 (taranmış) | Saarland: Urlaub im All? (çözümlü; 🔊 ses bekleniyor) | **Heidelberg TP:** Bargeld abschaffen? |
+| 24 | Ça 20.1 | Pronominaladverbien, Verweiswörter | Göttingen (online) LV | Göttingen: Gesunde Städte (T; çözümü ben hazırlayacağım) | Mehrsprachigkeit |
+| 25 | Pe 21.1 | Zweiteilige Konnektoren, je … desto | Göttingen (online) LV | Münster: Wohnungsnot (🔊 ses + çözüm/transkript bekleniyor) | Grafik: Stadt und Land |
 | 26 | Cu 22.1 | **Deneme:** ESSEN grammatik | **Tam deneme:** Sitzen ist das neue Rauchen | **Tam deneme:** `hv-beispielprüfung_vortrag.mp3` (S) | **Deneme:** Benotung von Lehrern (70 dk) |
 | 27 | Ct 23.1 | Zayıf konular + Passiv/Passiversatz tekrarı | Hata analizi (Gün 26) + karışık BS WiStr (çözümlü) | Hata analizi | **TP:** Der Konsum von Drogen |
 | 28 | Pz 24.1 | **Deneme:** Greifswald WiStr | **Tam deneme:** Greifswald LV | **Tam deneme:** Greifswald + `Hörtext Wirkung von Nachrichten.m4a` (S) | **Deneme:** Greifswald TP (70 dk) |
@@ -66,7 +66,7 @@ Kısaltmalar: **BS** TU Braunschweig (`TU-Braunschweig_…` dosyaları; derleme 
 - **Deneme setlerine önceden bakma:** „Die neue Arbeitswelt“ + „Lächeln“ (Gün 12), ESSEN + „Staub“ vortrag (Gün 26), Greifswald + „Nachrichten“ sesi (Gün 28). Göttingen 24–25'e kadar açılmaz.
 - **Gerçek sınav metinleri 60 dakikaya sığmaz** (sınavda LV + WiStr 90 dk). Lesen saatinde sadece LV sorularını yap. Gün 14'ten itibaren aynı metnin **WiStr** bölümünü ertesi günün Grammatik saatinin son 25 dakikasında çöz.
 - **(T) transkriptli Hören:** Hazırlanırken soruları ve metni ayrı dosyalara ayıracağım. Metni tablette sesli okut (Google „Okuma modu“ / Reading mode ya da herhangi bir TTS uygulaması). İlk dinlemede metne bakma.
-- **🔜 günleri:** Göndereceğin Hören kaynaklarıyla dolacak. Kaynak gelmezse yedek: DW Alltagsdeutsch ya da önceki bir Hören metnini dikte (Diktat) olarak tekrar.
+- **Gün 15–25 Hören:** `kaynaklar/dshsinav/hoeren/` klasöründeki setler (1.1.2027'de yüklendi). (T) = transkript var, sesli okut. 🔊 = ses dosyası henüz yok; gelmezse o gün transkriptli bir setle değiştirilir.
 - **Cumartesi** (Gün 6, 13, 20, 27): son saat hata defteri ve kelime tekrarı.
 
 ## Kaynaklar

@@ -33,6 +33,23 @@ Klasör: `kaynaklar/dshsinav/` (34 dosya, 87 MB). Kısaltmalar: **LV** Leseverst
 | TU Braunschweig 01-2008 | `TU-Braunschweig_2008-01_LV_Produktivitaet-bei-VW.pdf`, `TU-Braunschweig_2008-01_WiStr.pdf` | LV, WiStr | Produktivität bei VW | Hayır |
 | TU Braunschweig HV | `TU-Braunschweig_HV_Aufgaben.pdf` | HV soruları | — | Hayır, ses yok |
 
+## Hören setleri (`kaynaklar/dshsinav/hoeren/`, 1.1.2027)
+
+| Klasör | Konu | Sorular | Çözüm | Transkript | Ses | Gün |
+| --- | --- | --- | --- | --- | --- | --- |
+| hu-berlin-trinkgeld | Kulturgeschichte des Trinkgeldes | ✅ | ✅ | ✅ | ❌ | 15 |
+| potsdam-apple | Apple und Steve Jobs | ✅ | ✅ | ✅ | ❌ | 16 |
+| fulda-agiles-arbeiten | Agiles Arbeiten | ✅ | ✅ | ✅ | ❌ | 17 |
+| oldenburg-sinneswahrnehmung | Sinneswahrnehmung im Alter | ✅ | ✅ | ✅ | ❌ | 18 |
+| ku-eichstaett-arbeit | Arbeit (Antike bis heute) | ✅ | ✅ | ✅ | ❌ | 19 |
+| kassel-fachkraeftemangel | Fachkräftemangel | ✅ | ✅ | ✅ | ❌ | 20 |
+| bonn-familie | Familie | ✅ | ✅ (aynı dosyada) | ❌ | ❌ | 21 |
+| fu-berlin-phono-sapiens | Der Phono sapiens | ✅ | ✅ | ❌ | ❌ | 22 |
+| saarland-urlaub-im-all | Urlaub im All? | ✅ | ✅ | ❌ | ❌ | 23 |
+| goettingen-gesunde-staedte | Metropolen von morgen: Gesunde Städte | ✅ | ❌ | ✅ | ❌ | 24 |
+| muenster-wohnungsnot | Wohnungsnot in Deutschland | ✅ | ❌ | ❌ | ❌ | 25 |
+| tu-dortmund-laecheln-DENEME | Wie wirkt ein Lächeln? (Gün 12 denemesi; açma!) | ✅ | ✅ | ✅ | ✅ (`HV-AUDIO-…m4a`) | 12 |
+
 ## Notlar
 
 - Heidelberg LV dosyasının kopyası silindi (7.12.2026).
