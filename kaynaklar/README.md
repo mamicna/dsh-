@@ -37,7 +37,7 @@ Klasör: `kaynaklar/dshsinav/` (34 dosya, 87 MB). Kısaltmalar: **LV** Leseverst
 
 - Heidelberg LV dosyasının kopyası silindi (7.12.2026).
 - `Untitled` dosyaları `TU-Braunschweig_…` adlarıyla yeniden adlandırıldı.
-- Deneme setleri: „Die neue Arbeitswelt“ + „Lächeln“ (Gün 12), ESSEN + „Staub“ (Gün 26), Greifswald + „Nachrichten“ (Gün 29). Bunlara önceden bakma.
+- Deneme setleri: „Die neue Arbeitswelt“ + „Lächeln“ (Gün 12), ESSEN + „Staub“ (Gün 26), Greifswald + „Nachrichten“ (Gün 28). Bunlara önceden bakma.
 
 ## Plana yerleştirme
 

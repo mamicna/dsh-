@@ -1,6 +1,6 @@
 # Kelime Listesi
 
-Bütün günlerin kelimeleri. Cumartesi son saat, Gün 27 ve Gün 30'da tekrar edilir.
+Bütün günlerin kelimeleri. Cumartesi son saat, Gün 27 ve Gün 29'da tekrar edilir.
 
 Fiillerde: Präsens (düzensizse) – Präteritum – Perfekt. **trennbar** = ayrılabilen fiil. **D/A** = Dativ/Akkusativ.
 

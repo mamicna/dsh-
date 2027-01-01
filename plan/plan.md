@@ -1,9 +1,9 @@
-# 30 Günlük DSH Planı
+# DSH Planı (29 gün + sınav)
 
-- Süre: 8 Aralık 2026 – 26 Ocak 2027 (plan kullanıcının isteğiyle birkaç kez kaydırıldı; Gün 3–4: 23–24.12.2026, Gün 5'ten itibaren 1.1.2027)
+- Süre: 8 Aralık 2026 – 25 Ocak 2027 (plan kullanıcının isteğiyle birkaç kez kaydırıldı; Gün 3–4: 23–24.12.2026, Gün 5'ten itibaren 1.1.2027)
 - Günde 4 saat: Grammatik, Lesen, Hören, Schreiben (1'er saat)
 - Gramer B1'den başlar.
-- Sınav tarihi: henüz belli değil.
+- **Sınav tarihi: 26 Ocak 2027 (Salı).** Son tam deneme 24.1, 25.1 hafif tekrar günü. (Eski Gün 27 ve 28 tek güne birleştirildi.)
 
 ## Saatler (Europe/Berlin)
 
@@ -56,14 +56,14 @@ Kısaltmalar: **BS** TU Braunschweig (`TU-Braunschweig_…` dosyaları; derleme 
 | 24 | Ça 20.1 | Pronominaladverbien, Verweiswörter | Göttingen (online) LV | 🔜 | Mehrsprachigkeit |
 | 25 | Pe 21.1 | Zweiteilige Konnektoren, je … desto | Göttingen (online) LV | 🔜 | Grafik: Stadt und Land |
 | 26 | Cu 22.1 | **Deneme:** ESSEN grammatik | **Tam deneme:** Sitzen ist das neue Rauchen | **Tam deneme:** `hv-beispielprüfung_vortrag.mp3` (S) | **Deneme:** Benotung von Lehrern (70 dk) |
-| 27 | Ct 23.1 | Zayıf konular | Hata analizi (Gün 26) | Hata analizi + 🔜 | Deneme yazısını yeniden yaz |
-| 28 | Pz 24.1 | Passiv ve Passiversatz tekrarı | Karışık (BS WiStr çözümlü) | 🔜 | **TP:** Der Konsum von Drogen |
-| 29 | Pt 25.1 | **Deneme:** Greifswald WiStr | **Tam deneme:** Greifswald LV | **Tam deneme:** Greifswald + `Hörtext Wirkung von Nachrichten.m4a` (S) | **Deneme:** Greifswald TP (70 dk) |
-| 30 | Sa 26.1 | Hata defteri tekrarı | Hata analizi | Hata analizi | Son yazıya geri bildirim |
+| 27 | Ct 23.1 | Zayıf konular + Passiv/Passiversatz tekrarı | Hata analizi (Gün 26) + karışık BS WiStr (çözümlü) | Hata analizi | **TP:** Der Konsum von Drogen |
+| 28 | Pz 24.1 | **Deneme:** Greifswald WiStr | **Tam deneme:** Greifswald LV | **Tam deneme:** Greifswald + `Hörtext Wirkung von Nachrichten.m4a` (S) | **Deneme:** Greifswald TP (70 dk) |
+| 29 | Pt 25.1 | **Hafif tekrar (2–3 saat):** hata defteri + Redemittel | Greifswald hata analizi | – | Sınav günü stratejisi; erken yat |
+| – | **Sa 26.1** | **DSH SINAVI** | | | |
 
 ### Kurallar
 
-- **Deneme setlerine önceden bakma:** „Die neue Arbeitswelt“ + „Lächeln“ (Gün 12), ESSEN + „Staub“ vortrag (Gün 26), Greifswald + „Nachrichten“ sesi (Gün 29). Göttingen 24–25'e kadar açılmaz.
+- **Deneme setlerine önceden bakma:** „Die neue Arbeitswelt“ + „Lächeln“ (Gün 12), ESSEN + „Staub“ vortrag (Gün 26), Greifswald + „Nachrichten“ sesi (Gün 28). Göttingen 24–25'e kadar açılmaz.
 - **Gerçek sınav metinleri 60 dakikaya sığmaz** (sınavda LV + WiStr 90 dk). Lesen saatinde sadece LV sorularını yap. Gün 14'ten itibaren aynı metnin **WiStr** bölümünü ertesi günün Grammatik saatinin son 25 dakikasında çöz.
 - **(T) transkriptli Hören:** Hazırlanırken soruları ve metni ayrı dosyalara ayıracağım. Metni tablette sesli okut (Google „Okuma modu“ / Reading mode ya da herhangi bir TTS uygulaması). İlk dinlemede metne bakma.
 - **🔜 günleri:** Göndereceğin Hören kaynaklarıyla dolacak. Kaynak gelmezse yedek: DW Alltagsdeutsch ya da önceki bir Hören metnini dikte (Diktat) olarak tekrar.
