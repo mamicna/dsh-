@@ -63,6 +63,8 @@ Kısaltmalar: **BS** TU Braunschweig (`TU-Braunschweig_…` dosyaları; derleme 
 
 ### Kurallar
 
+- **Atlanan bölümler (yedek):** Gün 5 (1.1) Hören „Telefonkultur“ (T) ve Schreiben „Tourismus“ yapılmadı. Bir gün erken biterse ya da Gün 12'deki ilk denemeden önce boş vakit olursa bunlar yapılır.
+
 - **Deneme setlerine önceden bakma:** „Die neue Arbeitswelt“ + „Lächeln“ (Gün 12), ESSEN + „Staub“ vortrag (Gün 26), Greifswald + „Nachrichten“ sesi (Gün 28). Göttingen 24–25'e kadar açılmaz.
 - **Gerçek sınav metinleri 60 dakikaya sığmaz** (sınavda LV + WiStr 90 dk). Lesen saatinde sadece LV sorularını yap. Gün 14'ten itibaren aynı metnin **WiStr** bölümünü ertesi günün Grammatik saatinin son 25 dakikasında çöz.
 - **(T) transkriptli Hören:** Hazırlanırken soruları ve metni ayrı dosyalara ayıracağım. Metni tablette sesli okut (Google „Okuma modu“ / Reading mode ya da herhangi bir TTS uygulaması). İlk dinlemede metne bakma.
