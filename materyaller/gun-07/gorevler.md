@@ -1,4 +1,4 @@
-# Gün 7 — Pazar, 27 Aralık 2026 (14:30–18:45)
+# Gün 7 — Pazar, 3 Ocak 2027 (14:30–18:45)
 
 | Saat | Beceri | Konu |
 | --- | --- | --- |

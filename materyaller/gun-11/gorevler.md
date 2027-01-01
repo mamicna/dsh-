@@ -1,4 +1,4 @@
-# Gün 11 — Perşembe, 31 Aralık 2026 (15:00–19:00)
+# Gün 11 — Perşembe, 7 Ocak 2027 (15:00–19:00)
 
 | Saat | Beceri | Konu |
 | --- | --- | --- |

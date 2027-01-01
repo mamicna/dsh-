@@ -1,6 +1,6 @@
 # 30 Günlük DSH Planı
 
-- Süre: 8 Aralık 2026 – 19 Ocak 2027 (Gün 3'ten itibaren plan kullanıcının isteğiyle yeniden düzenlendi; Gün 3 = 23.12.2026)
+- Süre: 8 Aralık 2026 – 26 Ocak 2027 (plan kullanıcının isteğiyle birkaç kez kaydırıldı; Gün 3–4: 23–24.12.2026, Gün 5'ten itibaren 1.1.2027)
 - Günde 4 saat: Grammatik, Lesen, Hören, Schreiben (1'er saat)
 - Gramer B1'den başlar.
 - Sınav tarihi: henüz belli değil.
@@ -34,32 +34,32 @@ Kısaltmalar: **BS** TU Braunschweig (`TU-Braunschweig_…` dosyaları; derleme 
 | 2 | Ça 9.12 | weil, obwohl, deshalb, trotzdem | Heidelberg: Generation Z | DW Top-Thema | Vor- und Nachteile des Alleinwohnens |
 | 3 | Ça 23.12 | Kasus ve Präpositionen | BS 7-2005: Telefonieren übers Internet | DW Top-Thema | Wohnheim oder WG? |
 | 4 | Pe 24.12 | Adjektivdeklination | FH Aachen MT 10: Marathonlauf | DW Top-Thema | Sport im Alltag |
-| 5 | Cu 25.12 | Perfekt, Präteritum, Plusquamperfekt | BS 7-2006: Sicherheit bei Zügen | HTW Berlin: Ende der Telefonkultur? (T) | Tourismus: Chance oder Problem? |
-| 6 | Ct 26.12 | Relativsätze | HTW Berlin LV | DW Top-Thema | Soziale Medien |
-| 7 | Pz 27.12 | Vorgangs- ve Zustandspassiv | Halle: Abholzung / Palmöl | Heidelberg: Invasionsbiologie (T) | Plastikmüll |
-| 8 | Pt 28.12 | Passiv mit Modalverben | FH Aachen MT 4: Terra Preta | DW Top-Thema | Maßnahmen gegen den Klimawandel |
-| 9 | Sa 29.12 | Passiversatz | BS 3-2008: Containerschifffahrt | HKA: Flug ins All (T, çözümlü) | Kostenloser Nahverkehr |
-| 10 | Ça 30.12 | Konjunktiv II | BS 01-2008: Produktivität bei VW | FH Aachen MT 4: Wirtschaftskrise und Innovation (T) | Vier-Tage-Woche |
-| 11 | Pe 31.12 | Infinitivsätze, damit / um … zu | Mainz: Elektronische Nase (çözümlü) | `02_Titelnummer_2.wma` (S) | Homeoffice |
-| 12 | Cu 1.1 | Genitiv ve Genitivpräpositionen | **Deneme:** Die neue Arbeitswelt (LV + WiStr) | **Deneme:** Wie wirkt ein Lächeln (S) | Grafik: Redemittel |
-| 13 | Ct 2.1 | n-Deklination, Verben mit Präpositionen | LMU München LV | Mainz: EU-Binnenmarkt (T, çözümlü) | Studiengebühren |
-| 14 | Pz 3.1 | Nominalisierung | BS 1-2006: Unternehmen Forschung | LMU München: Stauforschung (T) | Grafik: Studierendenzahlen |
-| 15 | Pt 4.1 | Verbalisierung | BS 3-2007: Pionier der Energiebranche | 🔜 | KI im Studium |
-| 16 | Sa 5.1 | Nominal ↔ verbal: kausal, konzessiv | Kaiserslautern: Drohnen in der Energiebranche | 🔜 | Erneuerbare Energien |
-| 17 | Ça 6.1 | Nominal ↔ verbal: temporal, modal, final | BS 9-2006: Autotransportschiff / Ballastwasser | 🔜 | Vegetarische Mensa |
-| 18 | Pe 7.1 | Partizip I ve II als Adjektiv | HKA: Dunkle Infrastruktur | 🔜 | Ehrenamt |
-| 19 | Cu 8.1 | Erweiterte Partizipialattribute | BS 9-2007: Der achte Ozean | 🔜 | **FH Aachen MT 10, s. 13:** Mehrgenerationenwohnen |
-| 20 | Ct 9.1 | Partizipialattribut ↔ Relativsatz | BS 07-2006 WiStr + BS derlemesinden kalan bir sınav | 🔜 | Fachkräftemangel |
-| 21 | Pz 10.1 | Konjunktiv I, indirekte Rede | BS derlemesinden kalan bir sınav | 🔜 | Fake News |
-| 22 | Pt 11.1 | Subjektive Modalverben | FH Aachen DSH 5 (taranmış) | 🔜 | Stress im Studium |
-| 23 | Sa 12.1 | Nomen-Verb-Verbindungen | FH Aachen DSH 5 (taranmış) | 🔜 | **Heidelberg TP:** Bargeld abschaffen? |
-| 24 | Ça 13.1 | Pronominaladverbien, Verweiswörter | Göttingen (online) LV | 🔜 | Mehrsprachigkeit |
-| 25 | Pe 14.1 | Zweiteilige Konnektoren, je … desto | Göttingen (online) LV | 🔜 | Grafik: Stadt und Land |
-| 26 | Cu 15.1 | **Deneme:** ESSEN grammatik | **Tam deneme:** Sitzen ist das neue Rauchen | **Tam deneme:** `hv-beispielprüfung_vortrag.mp3` (S) | **Deneme:** Benotung von Lehrern (70 dk) |
-| 27 | Ct 16.1 | Zayıf konular | Hata analizi (Gün 26) | Hata analizi + 🔜 | Deneme yazısını yeniden yaz |
-| 28 | Pz 17.1 | Passiv ve Passiversatz tekrarı | Karışık (BS WiStr çözümlü) | 🔜 | **TP:** Der Konsum von Drogen |
-| 29 | Pt 18.1 | **Deneme:** Greifswald WiStr | **Tam deneme:** Greifswald LV | **Tam deneme:** Greifswald + `Hörtext Wirkung von Nachrichten.m4a` (S) | **Deneme:** Greifswald TP (70 dk) |
-| 30 | Sa 19.1 | Hata defteri tekrarı | Hata analizi | Hata analizi | Son yazıya geri bildirim |
+| 5 | Cu 1.1 | Perfekt, Präteritum, Plusquamperfekt | BS 7-2006: Sicherheit bei Zügen | HTW Berlin: Ende der Telefonkultur? (T) | Tourismus: Chance oder Problem? |
+| 6 | Ct 2.1 | Relativsätze | HTW Berlin LV | DW Top-Thema | Soziale Medien |
+| 7 | Pz 3.1 | Vorgangs- ve Zustandspassiv | Halle: Abholzung / Palmöl | Heidelberg: Invasionsbiologie (T) | Plastikmüll |
+| 8 | Pt 4.1 | Passiv mit Modalverben | FH Aachen MT 4: Terra Preta | DW Top-Thema | Maßnahmen gegen den Klimawandel |
+| 9 | Sa 5.1 | Passiversatz | BS 3-2008: Containerschifffahrt | HKA: Flug ins All (T, çözümlü) | Kostenloser Nahverkehr |
+| 10 | Ça 6.1 | Konjunktiv II | BS 01-2008: Produktivität bei VW | FH Aachen MT 4: Wirtschaftskrise und Innovation (T) | Vier-Tage-Woche |
+| 11 | Pe 7.1 | Infinitivsätze, damit / um … zu | Mainz: Elektronische Nase (çözümlü) | `02_Titelnummer_2.wma` (S) | Homeoffice |
+| 12 | Cu 8.1 | Genitiv ve Genitivpräpositionen | **Deneme:** Die neue Arbeitswelt (LV + WiStr) | **Deneme:** Wie wirkt ein Lächeln (S) | Grafik: Redemittel |
+| 13 | Ct 9.1 | n-Deklination, Verben mit Präpositionen | LMU München LV | Mainz: EU-Binnenmarkt (T, çözümlü) | Studiengebühren |
+| 14 | Pz 10.1 | Nominalisierung | BS 1-2006: Unternehmen Forschung | LMU München: Stauforschung (T) | Grafik: Studierendenzahlen |
+| 15 | Pt 11.1 | Verbalisierung | BS 3-2007: Pionier der Energiebranche | 🔜 | KI im Studium |
+| 16 | Sa 12.1 | Nominal ↔ verbal: kausal, konzessiv | Kaiserslautern: Drohnen in der Energiebranche | 🔜 | Erneuerbare Energien |
+| 17 | Ça 13.1 | Nominal ↔ verbal: temporal, modal, final | BS 9-2006: Autotransportschiff / Ballastwasser | 🔜 | Vegetarische Mensa |
+| 18 | Pe 14.1 | Partizip I ve II als Adjektiv | HKA: Dunkle Infrastruktur | 🔜 | Ehrenamt |
+| 19 | Cu 15.1 | Erweiterte Partizipialattribute | BS 9-2007: Der achte Ozean | 🔜 | **FH Aachen MT 10, s. 13:** Mehrgenerationenwohnen |
+| 20 | Ct 16.1 | Partizipialattribut ↔ Relativsatz | BS 07-2006 WiStr + BS derlemesinden kalan bir sınav | 🔜 | Fachkräftemangel |
+| 21 | Pz 17.1 | Konjunktiv I, indirekte Rede | BS derlemesinden kalan bir sınav | 🔜 | Fake News |
+| 22 | Pt 18.1 | Subjektive Modalverben | FH Aachen DSH 5 (taranmış) | 🔜 | Stress im Studium |
+| 23 | Sa 19.1 | Nomen-Verb-Verbindungen | FH Aachen DSH 5 (taranmış) | 🔜 | **Heidelberg TP:** Bargeld abschaffen? |
+| 24 | Ça 20.1 | Pronominaladverbien, Verweiswörter | Göttingen (online) LV | 🔜 | Mehrsprachigkeit |
+| 25 | Pe 21.1 | Zweiteilige Konnektoren, je … desto | Göttingen (online) LV | 🔜 | Grafik: Stadt und Land |
+| 26 | Cu 22.1 | **Deneme:** ESSEN grammatik | **Tam deneme:** Sitzen ist das neue Rauchen | **Tam deneme:** `hv-beispielprüfung_vortrag.mp3` (S) | **Deneme:** Benotung von Lehrern (70 dk) |
+| 27 | Ct 23.1 | Zayıf konular | Hata analizi (Gün 26) | Hata analizi + 🔜 | Deneme yazısını yeniden yaz |
+| 28 | Pz 24.1 | Passiv ve Passiversatz tekrarı | Karışık (BS WiStr çözümlü) | 🔜 | **TP:** Der Konsum von Drogen |
+| 29 | Pt 25.1 | **Deneme:** Greifswald WiStr | **Tam deneme:** Greifswald LV | **Tam deneme:** Greifswald + `Hörtext Wirkung von Nachrichten.m4a` (S) | **Deneme:** Greifswald TP (70 dk) |
+| 30 | Sa 26.1 | Hata defteri tekrarı | Hata analizi | Hata analizi | Son yazıya geri bildirim |
 
 ### Kurallar
 

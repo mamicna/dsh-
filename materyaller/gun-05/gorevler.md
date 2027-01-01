@@ -1,4 +1,4 @@
-# Gün 5 — Cuma, 25 Aralık 2026 (15:00–19:00)
+# Gün 5 — Cuma, 1 Ocak 2027 (15:00–19:00)
 
 | Saat | Beceri | Konu |
 | --- | --- | --- |

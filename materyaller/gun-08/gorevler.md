@@ -1,4 +1,4 @@
-# Gün 8 — Pazartesi, 28 Aralık 2026 (8:30–12:30)
+# Gün 8 — Pazartesi, 4 Ocak 2027 (8:30–12:30)
 
 | Saat | Beceri | Konu |
 | --- | --- | --- |

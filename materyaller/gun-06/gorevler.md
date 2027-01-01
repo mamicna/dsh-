@@ -1,4 +1,4 @@
-# Gün 6 — Cumartesi, 26 Aralık 2026 (8:00–13:00)
+# Gün 6 — Cumartesi, 2 Ocak 2027 (8:00–13:00)
 
 | Saat | Beceri | Konu |
 | --- | --- | --- |

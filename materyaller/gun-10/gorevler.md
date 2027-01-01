@@ -1,4 +1,4 @@
-# Gün 10 — Çarşamba, 30 Aralık 2026 (9:00–13:00)
+# Gün 10 — Çarşamba, 6 Ocak 2027 (9:00–13:00)
 
 | Saat | Beceri | Konu |
 | --- | --- | --- |

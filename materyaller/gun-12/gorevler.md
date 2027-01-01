@@ -1,4 +1,4 @@
-# Gün 12 — Cuma, 1 Ocak 2027 (15:00–19:00) — İLK DENEME SINAVI
+# Gün 12 — Cuma, 8 Ocak 2027 (15:00–19:00) — İLK DENEME SINAVI
 
 | Saat | Beceri | Konu |
 | --- | --- | --- |
