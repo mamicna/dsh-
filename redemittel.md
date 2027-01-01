@@ -484,3 +484,33 @@ Sütun „Satzbau“: kalıptan sonra fiilin nereye gittiği. **V2** = fiil heme
 | …, damit sowohl … als auch … profitieren. | damit + V-Ende | …, damit sowohl die Mitarbeiter als auch die Firmen profitieren. |
 | Um … zu …, sollten Unternehmen … | um … zu + V1 | Um den Teamgeist zu stärken, sollten Unternehmen feste Bürotage einführen. |
 | Abschließend lässt sich sagen, dass … | sich lassen + V-Ende | Abschließend lässt sich sagen, dass das Homeoffice bleiben wird. |
+
+## Gün 12 — Grafik beschreiben (temel kalıplar)
+
+### Einleitung
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Die Tabelle / Grafik zeigt, wie viel Prozent … | V-Ende | Die Tabelle zeigt, wie viel Prozent der Beschäftigten im Homeoffice arbeiten. |
+| Die Grafik gibt Auskunft über … (+ Akk.) | | Die Grafik gibt Auskunft über den Anteil der Beschäftigten im Homeoffice. |
+| Die Daten stammen von … / aus dem Jahr … | | Die Daten stammen aus den Jahren 2019 bis 2023. |
+| Die Angaben sind in Prozent. | | |
+
+### Werte und Entwicklung
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Im Jahr … lag der Anteil bei … | liegen bei + D | Im Jahr 2019 lag der Anteil bei 13 %. |
+| Der Anteil ist von … auf … gestiegen. | sein + Partizip II | Der Anteil ist von 13 % auf 25 % gestiegen. |
+| Die Zahl ist um … (Prozentpunkte) gesunken. | um = miktar | Die Zahl ist um einen Prozentpunkt gesunken. |
+| … hat sich (fast) verdoppelt / halbiert. | reflexiv | Der Wert hat sich fast verdoppelt. |
+| … blieb (nahezu) gleich / stagnierte. | | Zwischen 2021 und 2023 blieb der Wert nahezu gleich. |
+
+### Vergleich und Auffälligkeit
+
+| Kalıp | Satzbau | Örnek |
+| --- | --- | --- |
+| Während …, … | V-Ende, dann V1 | Während 2019 mehr Männer im Homeoffice arbeiteten, lag 2021 der Anteil der Frauen höher. |
+| Im Vergleich zu … (+ D) | | Im Vergleich zu den Männern arbeiteten 2021 mehr Frauen zu Hause. |
+| Besonders auffällig ist, dass … | V-Ende | Besonders auffällig ist, dass der Anteil 2023 leicht zurückging. |
+| Insgesamt lässt sich sagen, dass … | V-Ende | Insgesamt lässt sich sagen, dass das Homeoffice an Bedeutung gewonnen hat. |
