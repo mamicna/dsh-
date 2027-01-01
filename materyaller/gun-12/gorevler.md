@@ -159,7 +159,7 @@ Kural: **Fiil → isim** (*gestalten → die Gestaltung*), **nesne → Genitiv**
 
 **Dosyalar:** `deneme-hoeren-Laecheln.mp3` (9 dk) + `deneme-hoeren-sorular.pdf` (5 sayfa, 36 puan).
 
-⚠ Bu bir **gerçek ses kaydı**, transkripti yok. Ben sesi dinleyemediğim için Hören'in resmi çözümü elimde **yok**. Cevaplarını gönderince yayımlanmış araştırma bilgisine ve cevaplarının tutarlılığına göre değerlendireceğim, ama kesin puan veremeyeceğim.
+⚠ Bu bir **gerçek ses kaydı** (TU Dortmund). Resmî çözümü ve transkripti var: `deneme-hoeren-loesungen.pdf` ve `deneme-hoeren-transkript.pdf`. **Bunları Hören bitmeden açma.**
 
 ### Adımlar (sınav koşulları)
 

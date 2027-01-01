@@ -92,7 +92,7 @@ b) Im Homeoffice müssen sich die Arbeitnehmer nicht für die Arbeit ankleiden u
 
 ## Deneme Hören
 
-Resmî çözüm yok ve ben ses kaydını dinleyemiyorum. Cevaplarını gönder; yayımlanmış araştırma bilgisine ve cevaplarının tutarlılığına göre değerlendireceğim (kesin puan değil).
+**Resmî çözüm var:** `deneme-hoeren-loesungen.pdf` (TU Dortmund). Transkript: `deneme-hoeren-transkript.pdf`. İkisini de Hören'i bitirdikten sonra aç. Cevaplarını bu resmî çözüme göre puanlayacağım.
 
 ## Schreiben
 
