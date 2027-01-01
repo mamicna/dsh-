@@ -41,7 +41,7 @@ Klasör: `kaynaklar/dshsinav/` (34 dosya, 87 MB). Kısaltmalar: **LV** Leseverst
 | potsdam-apple | Apple und Steve Jobs | ✅ | ✅ | ✅ | ✅ | 16 |
 | fulda-agiles-arbeiten | Agiles Arbeiten | ✅ | ✅ | ✅ | ✅ | 17 |
 | oldenburg-sinneswahrnehmung | Sinneswahrnehmung im Alter | ✅ | ✅ | ✅ | ✅ | 18 |
-| ku-eichstaett-arbeit | Was ist Arbeit? (ses SoundCloud'da: uni.eichstätt, yüklenmedi) | ✅ | ✅ | ✅ | ❌ | 19 |
+| ku-eichstaett-arbeit | Was ist Arbeit? (ses: https://soundcloud.com/uni-eichstaett/hortext-was-ist-arbeit-zur-veranderung-eines-begriffs) | ✅ | ✅ | ✅ | ❌ | 19 |
 | kassel-fachkraeftemangel | Fachkräftemangel | ✅ | ✅ | ✅ | ❌ | 20 |
 | bonn-familie | Familie | ✅ | ✅ (aynı dosyada) | ❌ | ✅ | 21 |
 | fu-berlin-phono-sapiens | Der Phono sapiens | ✅ | ✅ | ❌ | ✅ | 22 |

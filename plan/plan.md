@@ -48,13 +48,13 @@ Kısaltmalar: **BS** TU Braunschweig (`TU-Braunschweig_…` dosyaları; derleme 
 | 16 | Sa 12.1 | Nominal ↔ verbal: kausal, konzessiv | Kaiserslautern: Drohnen in der Energiebranche | Potsdam: Apple und Steve Jobs (S, çözümlü) | Erneuerbare Energien |
 | 17 | Ça 13.1 | Nominal ↔ verbal: temporal, modal, final | BS 9-2006: Autotransportschiff / Ballastwasser | Fulda: Agiles Arbeiten (S, çözümlü) | Vegetarische Mensa |
 | 18 | Pe 14.1 | Partizip I ve II als Adjektiv | HKA: Dunkle Infrastruktur | Oldenburg: Sinneswahrnehmung im Alter (S, çözümlü) | Ehrenamt |
-| 19 | Cu 15.1 | Erweiterte Partizipialattribute | BS 9-2007: Der achte Ozean | KU Eichstätt: Was ist Arbeit? (T, çözümlü; ses SoundCloud'da, yüklenmedi) | **FH Aachen MT 10, s. 13:** Mehrgenerationenwohnen |
+| 19 | Cu 15.1 | Erweiterte Partizipialattribute | BS 9-2007: Der achte Ozean | KU Eichstätt: Was ist Arbeit? (S: SoundCloud linki, çözümlü) | **FH Aachen MT 10, s. 13:** Mehrgenerationenwohnen |
 | 20 | Ct 16.1 | Partizipialattribut ↔ Relativsatz | BS 07-2006 WiStr + BS derlemesinden kalan bir sınav | Kassel: Fachkräftemangel (T, çözümlü) | Fachkräftemangel |
 | 21 | Pz 17.1 | Konjunktiv I, indirekte Rede | BS derlemesinden kalan bir sınav | Bonn: Familie (S, çözümlü) | Fake News |
 | 22 | Pt 18.1 | Subjektive Modalverben | FH Aachen DSH 5 (taranmış) | FU Berlin: Der Phono sapiens (S, çözümlü) | Stress im Studium |
 | 23 | Sa 19.1 | Nomen-Verb-Verbindungen | FH Aachen DSH 5 (taranmış) | Saarland: Urlaub im All? (S, çözümlü) | **Heidelberg TP:** Bargeld abschaffen? |
 | 24 | Ça 20.1 | Pronominaladverbien, Verweiswörter | Göttingen (online) LV | Göttingen: Gesunde Städte (T; çözümü ben hazırlayacağım) | Mehrsprachigkeit |
-| 25 | Pe 21.1 | Zweiteilige Konnektoren, je … desto | Göttingen (online) LV | Münster: Wohnungsnot (S; çözüm yok, ben hazırlayamam → yedek: Kassel/Eichstätt tekrar ya da çözüm gelirse) | Grafik: Stadt und Land |
+| 25 | Pe 21.1 | Zweiteilige Konnektoren, je … desto | Göttingen (online) LV | Münster: Wohnungsnot (S; resmî çözüm ve transkript yok → sadece not alma + özet pratiği, değerlendirme tutarlılığa göre) | Grafik: Stadt und Land |
 | 26 | Cu 22.1 | **Deneme:** ESSEN grammatik | **Tam deneme:** Sitzen ist das neue Rauchen | **Tam deneme:** `hv-beispielprüfung_vortrag.mp3` (S) | **Deneme:** Benotung von Lehrern (70 dk) |
 | 27 | Ct 23.1 | Zayıf konular + Passiv/Passiversatz tekrarı | Hata analizi (Gün 26) + karışık BS WiStr (çözümlü) | Hata analizi | **TP:** Der Konsum von Drogen |
 | 28 | Pz 24.1 | **Deneme:** Greifswald WiStr | **Tam deneme:** Greifswald LV | **Tam deneme:** Greifswald + `Hörtext Wirkung von Nachrichten.m4a` (S) | **Deneme:** Greifswald TP (70 dk) |
